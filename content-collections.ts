@@ -148,6 +148,7 @@ const blogs = defineCollection({
     layout: z.enum(['PostLayout', 'PostSimple', 'PostBanner']).optional(),
     canonicalUrl: z.string().optional(),
     includeImageInPreview: z.boolean().optional(),
+    railImage: z.string().optional(),
     prefetch: z.boolean().optional(),
   }),
   transform: async ({ content, ...doc }, context) => {

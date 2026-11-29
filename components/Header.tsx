@@ -8,7 +8,7 @@ import { Image } from './Image';
 
 export function Header() {
   return (
-    <header className="border-b border-b-(--pattern-fg) bg-white dark:bg-gray-950">
+    <header className="border-b border-b-(--pattern-fg) bg-gray-100 dark:bg-gray-900/50">
       <div className="mx-auto flex w-full max-w-4xl items-center justify-between px-4 py-10 xl:max-w-7xl">
         <div className="flex flex-row items-center">
           <CustomLink href="/" aria-label={siteMetadata.headerTitle}>

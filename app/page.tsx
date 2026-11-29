@@ -10,7 +10,7 @@ import clsx from 'clsx';
 import sharp from 'sharp';
 import type { CSSProperties } from 'react';
 
-const MAX_DISPLAY = 10;
+const MAX_DISPLAY = 5;
 
 export default async function Page() {
   const sortedPosts = sortPosts(allBlogs);
@@ -128,7 +128,7 @@ export default async function Page() {
                                 <CustomLink
                                   href={`/blog/${slug}`}
                                   prefetch={prefetch}
-                                  className="text-red-500 dark:text-yellow-100 dark:hover:text-blue-200"
+                                  className="text-red-900 hover:text-blue-800 dark:text-yellow-100 dark:hover:text-blue-200"
                                 >
                                   {title}
                                 </CustomLink>
@@ -141,7 +141,7 @@ export default async function Page() {
                                 </div>
                               ) : null}
                             </div>
-                            <div className="prose max-w-none text-gray-500 dark:text-gray-300">
+                            <div className="prose max-w-none text-gray-700 dark:text-gray-300">
                               {summary}
                             </div>
                           </div>
@@ -163,18 +163,21 @@ export default async function Page() {
               }
             )}
         </ul>
+        {posts.length > MAX_DISPLAY && (
+          <div className="py-8">
+            <div className="mx-auto max-w-4xl px-2 xl:grid xl:max-w-6xl xl:grid-cols-4">
+              <div className="text-base leading-6 font-medium xl:col-span-3 xl:col-start-2">
+                <CustomLink
+                  href="/blog"
+                  className="text-blue-700 hover:text-yellow-900 dark:text-blue-200 dark:hover:text-yellow-100"
+                >
+                  View all {posts.length} posts &rarr;
+                </CustomLink>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
-      {posts.length > MAX_DISPLAY && (
-        <div className="mb-2 flex justify-end px-2 text-base leading-6 font-medium">
-          <CustomLink
-            href="/blog"
-            className="text-primary-500 hover:text-primary-600 dark:hover:text-primary-400"
-            aria-label="All posts"
-          >
-            All Posts &rarr;
-          </CustomLink>
-        </div>
-      )}
     </>
   );
 }

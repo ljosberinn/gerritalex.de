@@ -14,12 +14,15 @@ interface LayoutProps {
 }
 
 export default function PostMinimal({ content, next, prev, children }: LayoutProps) {
-  const { title, images } = content;
+  const { title, images, railImage } = content;
   const displayImage =
     images && images.length > 0 ? images[0] : 'https://picsum.photos/seed/picsum/800/400';
 
   return (
     <>
+      {railImage ? (
+        <style>{`.rail{background-image:linear-gradient(var(--rail-veil),var(--rail-veil)),url(${JSON.stringify(railImage)});background-size:unset;background-attachment:unset}`}</style>
+      ) : null}
       <ScrollTop />
       <article>
         <div className="pb-10 text-center dark:border-gray-700">

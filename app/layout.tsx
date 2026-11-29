@@ -17,7 +17,7 @@ const space_grotesk = Space_Grotesk({
 });
 
 const railClassName =
-  'row-span-full row-start-1 hidden border-x border-x-(--pattern-fg) bg-[image:repeating-linear-gradient(315deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_0,_transparent_50%)] bg-[size:10px_10px] bg-fixed 2xl:block';
+  'rail row-span-full row-start-1 hidden border-x border-x-(--pattern-fg) bg-[image:repeating-linear-gradient(315deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_0,_transparent_50%)] bg-[size:10px_10px] bg-fixed 2xl:block';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteMetadata.siteUrl),
@@ -111,7 +111,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 
       <body className="bg-white text-black antialiased dark:bg-gray-950 dark:text-white">
         <ThemeProviders>
-          <div className="flex h-screen flex-col justify-between font-sans [--pattern-fg:var(--color-gray-950)]/5 dark:[--pattern-fg:var(--color-white)]/10">
+          <div className="flex h-screen flex-col justify-between font-sans [--pattern-fg:var(--color-gray-950)]/5 [--rail-veil:var(--color-white)]/85 dark:[--pattern-fg:var(--color-white)]/10 dark:[--rail-veil:var(--color-gray-950)]/85">
             <SearchProvider searchDocumentsPath={siteMetadata.search.searchDocumentsPath}>
               <Header />
               <div className="grid flex-1 grid-cols-1 grid-rows-[1fr] md:grid-cols-[1fr_min(96rem,100%)_1fr]">

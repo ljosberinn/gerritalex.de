@@ -34,7 +34,7 @@ export function ListLayoutWithTags({ posts, title }: ListLayoutProps) {
           </h1>
         </div>
         <div className="flex sm:space-x-6 md:space-x-12">
-          <div className="hidden h-full max-h-screen max-w-[280px] min-w-[200px] flex-wrap overflow-auto bg-gray-50 pt-5 sm:flex dark:bg-gray-900/70">
+          <div className="hidden h-full max-h-screen max-w-[280px] min-w-[200px] shrink-0 flex-wrap overflow-auto bg-gray-50 pt-5 sm:flex dark:bg-gray-900/70">
             <div className="px-6 py-4">
               {pathname.startsWith('/blog') ? (
                 <h3 className="text-primary-500 font-bold uppercase">All Posts</h3>
@@ -46,18 +46,18 @@ export function ListLayoutWithTags({ posts, title }: ListLayoutProps) {
                   All Posts
                 </CustomLink>
               )}
-              <ul>
+              <ul className="mt-1">
                 {sortedTags.map((t) => {
                   return (
-                    <li key={t} className="my-3">
+                    <li key={t}>
                       {decodeURI(pathname.split('/tags/')[1]) === slug(t) ? (
-                        <h3 className="text-primary-500 inline px-3 py-2 text-sm font-bold uppercase">
+                        <h3 className="text-primary-500 block px-3 py-2 text-sm font-bold whitespace-nowrap uppercase">
                           {`${t} (${tagCounts[t]})`}
                         </h3>
                       ) : (
                         <CustomLink
                           href={`/tags/${slug(t)}`}
-                          className="hover:text-primary-500 dark:hover:text-primary-500 px-3 py-2 text-sm font-medium text-gray-500 uppercase dark:text-gray-300"
+                          className="hover:text-primary-500 dark:hover:text-primary-500 block px-3 py-2 text-sm font-medium whitespace-nowrap text-gray-500 uppercase dark:text-gray-300"
                           aria-label={`View posts tagged ${t}`}
                         >
                           {`${t} (${tagCounts[t]})`}
@@ -145,7 +145,7 @@ export function ListLayoutWithTags({ posts, title }: ListLayoutProps) {
                                 <CustomLink
                                   href={`/blog/${slug}`}
                                   prefetch={prefetch}
-                                  className="text-red-500 dark:text-yellow-100 dark:hover:text-blue-200"
+                                  className="text-red-900 hover:text-blue-800 dark:text-yellow-100 dark:hover:text-blue-200"
                                 >
                                   {title}
                                 </CustomLink>
@@ -158,7 +158,7 @@ export function ListLayoutWithTags({ posts, title }: ListLayoutProps) {
                                 </div>
                               ) : null}
                             </div>
-                            <div className="prose max-w-none text-gray-500 dark:text-gray-300">
+                            <div className="prose max-w-none text-gray-700 dark:text-gray-300">
                               {summary}
                             </div>
                           </div>
