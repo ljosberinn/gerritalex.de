@@ -71,20 +71,21 @@
       "genres": [
         "Sci-Fi & Fantasy",
         "Action & Adventure",
-        "Drama"
+        "Drama",
+        "War & Politics"
       ],
-      "seasons": 1,
+      "seasons": 2,
       "tagline": "Warrior. Outcast. Rebel. Jedi.",
       "release": {
-        "day": 22,
-        "month": 8,
+        "day": 3,
+        "month": 10,
         "year": 2023
       },
-      "episodes": 8
+      "episodes": 16
     },
     "favorite": false,
     "episodesSeen": 8,
-    "state": "finished"
+    "state": "upcoming"
   },
   {
     "title": "Alien: Earth",
@@ -344,7 +345,7 @@
   {
     "title": "Carrie",
     "id": 288673,
-    "state": "finished",
+    "state": "upcoming",
     "episodesSeen": 8,
     "metadata": {
       "genres": [
@@ -352,7 +353,7 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "seasons": 1,
+      "seasons": 2,
       "tagline": "She just wanted a friend. They gave her a fight.",
       "release": {
         "day": 7,
@@ -696,15 +697,15 @@
       "seasons": 5,
       "tagline": "The fight for freedom lies beyond the stars.",
       "release": {
-        "day": 1,
-        "month": 11,
-        "year": 2019
+        "day": 28,
+        "month": 5,
+        "year": 2026
       },
       "episodes": 50
     },
     "favorite": false,
     "episodesSeen": 50,
-    "state": "finished"
+    "state": "upcoming"
   },
   {
     "title": "Foundation",
@@ -1059,18 +1060,18 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "seasons": 2,
-      "tagline": "Fight together or fall apart.",
+      "seasons": 3,
+      "tagline": "The threat has evolved.",
       "release": {
-        "day": 21,
+        "day": 23,
         "month": 10,
-        "year": 2021
+        "year": 2025
       },
-      "episodes": 20
+      "episodes": 30
     },
     "favorite": false,
     "episodesSeen": 20,
-    "state": "finished"
+    "state": "abandoned"
   },
   {
     "title": "Jeffrey Dahmer - Monster",
@@ -1420,7 +1421,7 @@
   {
     "title": "Murderbot",
     "id": 241554,
-    "state": "finished",
+    "state": "upcoming",
     "metadata": {
       "genres": [
         "Comedy",
@@ -1430,8 +1431,8 @@
       "seasons": 1,
       "tagline": "Built to destroy. Forced to connect.",
       "release": {
-        "day": 15,
-        "month": 5,
+        "day": 10,
+        "month": 7,
         "year": 2025
       },
       "episodes": 10
@@ -1999,7 +2000,7 @@
   {
     "id": 126308,
     "title": "Shōgun",
-    "state": "finished",
+    "state": "upcoming",
     "metadata": {
       "genres": [
         "Drama",
@@ -2008,8 +2009,8 @@
       "seasons": 1,
       "tagline": "An epic saga of war, passion, and power set in Feudal Japan.",
       "release": {
-        "day": 27,
-        "month": 2,
+        "day": 23,
+        "month": 4,
         "year": 2024
       },
       "episodes": 10
@@ -2631,8 +2632,8 @@
       "episodes": 24
     },
     "favorite": false,
-    "episodesSeen": 20,
-    "state": "ongoing"
+    "episodesSeen": 24,
+    "state": "upcoming"
   },
   {
     "title": "The Lost Symbol",
@@ -2726,18 +2727,18 @@
         "Mystery",
         "Crime"
       ],
-      "seasons": 1,
-      "tagline": "",
+      "seasons": 2,
+      "tagline": "The past is a deadly weapon.",
       "release": {
-        "day": 21,
+        "day": 1,
         "month": 2,
-        "year": 2016
+        "year": 2026
       },
-      "episodes": 6
+      "episodes": 12
     },
     "favorite": false,
     "episodesSeen": 6,
-    "state": "finished"
+    "state": "abandoned"
   },
   {
     "title": "The Outsider",
