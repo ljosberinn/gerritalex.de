@@ -23,7 +23,7 @@ export default function PostMinimal({ content, next, prev, children }: LayoutPro
       <ScrollTop />
       <article>
         <div className="pb-10 text-center dark:border-gray-700">
-          <div className="relative aspect-3/1 w-full">
+          <div className="flex aspect-3/1 w-full justify-center">
             <Image src={displayImage} alt={title} className="object-cover" />
           </div>
           <div className="relative pt-10">
