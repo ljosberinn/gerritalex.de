@@ -1,198 +1,265 @@
+import clsx from 'clsx';
+import { Fragment, type ReactNode } from 'react';
 import data from '../prebuild/release-cadence.json' with { type: 'json' };
+import { TableWrapper } from './TableWrapper';
 
-const groupByMajorVersion = data.reduce<Array<typeof data>>((acc, dataset) => {
-  if (acc.length === 0) {
-    acc.push([dataset]);
-  } else {
-    const [majorVersion] = dataset.patch.split('.');
+const DAY_MS = 86_400_000;
+// Release dates are US Tuesdays; realms come back from maintenance around 7am PT.
+const LIVE_AT_UTC_MS = 15 * 3_600_000;
 
-    const last = acc[acc.length - 1];
-    const [lastMajorVersion] = last[last.length - 1].patch.split('.');
-
-    if (majorVersion === lastMajorVersion) {
-      last.push(dataset);
-    } else {
-      acc.push([dataset]);
-    }
-  }
-
-  return acc;
-}, []);
-
-type AnnouncementDateProps = {
-  url: string | null;
-  date: string | null;
+const EXPANSIONS: Record<number, string> = {
+  7: 'Legion',
+  8: 'Battle for Azeroth',
+  9: 'Shadowlands',
+  10: 'Dragonflight',
+  11: 'The War Within',
+  12: 'Midnight',
+  13: 'The Last Titan',
 };
 
-function AnnouncementDate({ date, url }: AnnouncementDateProps) {
-  if (date) {
-    if (url) {
-      return (
-        <a href={url} target="_blank" rel="noopener noreferrer">
-          <time dateTime={date}>{date}</time>
-        </a>
-      );
-    }
-    return <time dateTime={date}>{date}</time>;
-  }
+// The page is statically rendered, so "live" is relative to the last build.
+const buildTime = new Date();
 
-  return <span>-</span>;
+const dateFormat = new Intl.DateTimeFormat('en-US', {
+  month: 'short',
+  day: 'numeric',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+
+type Release = {
+  patch: string;
+  name: string | null;
+  major: number;
+  minor: number;
+  point: number;
+  date: Date;
+  estimated: boolean;
+  announcement: Date | null;
+  url: string | null;
+};
+
+type ReleaseWithIntervals = Release & {
+  weeksSincePrevious: number | null;
+  weeksSinceLastMinor: number | null;
+  leadDays: number | null;
+};
+
+function daysBetween(from: Date, to: Date) {
+  return Math.round((to.getTime() - from.getTime()) / DAY_MS);
 }
 
-function ReleaseDate({ date }: { date: string | null }) {
-  if (date === null) {
-    return <span>TBA</span>;
-  }
+function weeksBetween(from: Date, to: Date) {
+  return Math.round(daysBetween(from, to) / 7);
+}
 
-  const isEstimation = date.startsWith('?');
+function toIsoDate(date: Date) {
+  return date.toISOString().slice(0, 10);
+}
 
-  if (isEstimation) {
+const parsed: Release[] = data.toReversed().map((entry) => {
+  const [major, minor, point = 0] = entry.patch.split('.').map(Number);
+  const estimated = entry.releaseDate.startsWith('?');
+
+  return {
+    patch: entry.patch,
+    name: entry.name,
+    major,
+    minor,
+    point,
+    date: new Date(estimated ? entry.releaseDate.slice(1) : entry.releaseDate),
+    estimated,
+    announcement: entry.announcementDate ? new Date(entry.announcementDate) : null,
+    url: entry.url,
+  };
+});
+
+function firstOfMinor(major: number, minor: number) {
+  return parsed.find((other) => other.major === major && other.minor === minor);
+}
+
+const releases: ReleaseWithIntervals[] = parsed.map((release, index) => {
+  const previous = parsed[index - 1];
+  // Measured between the first releases of each minor, since pre-patches aren't always x.0.0 (7.0.3, 8.0.1, 9.0.1).
+  const previousMinor =
+    release.minor > 0 && firstOfMinor(release.major, release.minor) === release
+      ? firstOfMinor(release.major, release.minor - 1)
+      : undefined;
+
+  return {
+    ...release,
+    weeksSincePrevious: previous ? weeksBetween(previous.date, release.date) : null,
+    weeksSinceLastMinor: previousMinor ? weeksBetween(previousMinor.date, release.date) : null,
+    leadDays: release.announcement ? daysBetween(release.announcement, release.date) : null,
+  };
+});
+
+function isLive(release: Release) {
+  return release.date.getTime() + LIVE_AT_UTC_MS <= buildTime.getTime();
+}
+
+const live = releases.findLast((release) => !release.estimated && isLive(release));
+
+const newestFirstByExpansion = Map.groupBy(releases.toReversed(), (release) => release.major);
+
+function ReleaseDate({ release }: { release: Release }) {
+  return (
+    <time dateTime={toIsoDate(release.date)}>
+      {release.estimated && '~'}
+      {dateFormat.format(release.date)}
+    </time>
+  );
+}
+
+function Notice({ release, announcement }: { release: ReleaseWithIntervals; announcement: Date }) {
+  const lead = (
+    <time dateTime={toIsoDate(announcement)} title={`Announced ${dateFormat.format(announcement)}`}>
+      {release.leadDays}d notice
+    </time>
+  );
+
+  if (release.url) {
     return (
-      <i>
-        ?? <time dateTime={date.slice(1)}>{date.slice(1)}</time> ??
-      </i>
+      <a
+        href={release.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="not-prose hover:underline"
+      >
+        {lead}
+      </a>
     );
   }
 
-  return <time dateTime={date}>{date}</time>;
+  return lead;
 }
 
-type SinceLastReleaseProps = {
-  currentReleaseDate: string;
-  previousReleaseDate: string | null;
-};
+// Prose zeroes the outer cell padding, which leaves striped rows flush with their text.
+const edgePadding = '*:first:ps-2 *:last:pe-2';
 
-function SinceLastRelease({ currentReleaseDate, previousReleaseDate }: SinceLastReleaseProps) {
-  if (previousReleaseDate === null) {
-    return null;
-  }
+function Secondary({ children }: { children: ReactNode }) {
+  return <span className="block text-xs text-gray-500 dark:text-gray-400">{children}</span>;
+}
 
-  const currentIsEstimation = currentReleaseDate.startsWith('?');
-  const previousIsEstimation = previousReleaseDate.startsWith('?');
-
-  const current = new Date(currentIsEstimation ? currentReleaseDate.slice(1) : currentReleaseDate);
-  const previous = new Date(
-    previousIsEstimation ? previousReleaseDate.slice(1) : previousReleaseDate
-  );
-
-  const daysBetweenLastPatch = Math.floor(
-    (current.getTime() - previous.getTime()) / (1000 * 60 * 60 * 24)
-  );
-
+function ReleaseRow({ release, striped }: { release: ReleaseWithIntervals; striped: boolean }) {
   return (
-    <>
-      {daysBetweenLastPatch}d / {daysBetweenLastPatch / 7}w
-    </>
+    <tr
+      className={clsx(
+        edgePadding,
+        // The child selector outranks prose's cell padding, which a plain `*:py-*` would tie with.
+        'border-b-0 [&>td]:py-1 [&>td]:leading-snug',
+        release === live
+          ? 'bg-primary-500/10 *:first:shadow-[inset_3px_0_0_var(--color-primary-500)]'
+          : striped && 'bg-gray-50 dark:bg-gray-900',
+        release.estimated && 'text-gray-500 italic dark:text-gray-400'
+      )}
+    >
+      <td>
+        <span className="whitespace-nowrap">
+          <a
+            href={`https://warcraft.wiki.gg/wiki/Patch_${release.patch}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={clsx(
+              'no-underline hover:underline',
+              // Opts out of prose's link colour so estimates take the row's muted text colour.
+              release.estimated && 'not-prose',
+              release.point === 0 && 'font-bold'
+            )}
+          >
+            {release.patch}
+          </a>
+          {release === live && (
+            <span className="bg-primary-500 ml-2 rounded px-1.5 py-0.5 text-xs font-normal text-white not-italic">
+              live
+            </span>
+          )}
+        </span>
+        {/* Always present, so unnamed and unannounced patches keep the same row height. */}
+        <Secondary>{release.name ?? ' '}</Secondary>
+      </td>
+
+      <td className="tabular-nums">
+        <span className="whitespace-nowrap">
+          <ReleaseDate release={release} />
+        </span>
+        {release.announcement && (
+          <Secondary>
+            <Notice release={release} announcement={release.announcement} />
+          </Secondary>
+        )}
+      </td>
+
+      <td className="text-right tabular-nums">
+        {release.weeksSincePrevious !== null && `${release.weeksSincePrevious}w`}
+      </td>
+    </tr>
   );
-}
-
-type SinceLastMinorPatchProps = {
-  thisPatch: (typeof groupByMajorVersion)[number][number];
-  group: (typeof groupByMajorVersion)[number];
-};
-
-function SinceLastMinorPatch({ thisPatch, group }: SinceLastMinorPatchProps) {
-  if (!thisPatch.patch.endsWith('.0')) {
-    return null;
-  }
-
-  const minor = thisPatch.patch.split('.').map(Number)[1];
-
-  for (const release of group) {
-    const [_, otherMinor, otherPatch] = release.patch.split('.').map(Number);
-
-    if (otherMinor === minor - 1 && otherPatch === 0) {
-      const currentIsEstimation = thisPatch.releaseDate.startsWith('?');
-      const previousIsEstimation = release.releaseDate.startsWith('?');
-
-      const current = new Date(
-        currentIsEstimation ? thisPatch.releaseDate.slice(1) : thisPatch.releaseDate
-      );
-      const previous = new Date(
-        previousIsEstimation ? release.releaseDate.slice(1) : release.releaseDate
-      );
-
-      const daysBetweenLastPatch = Math.floor(
-        (current.getTime() - previous.getTime()) / (1000 * 60 * 60 * 24)
-      );
-
-      return (
-        <>
-          {daysBetweenLastPatch}d / {daysBetweenLastPatch / 7}w
-        </>
-      );
-    }
-  }
-
-  return null;
 }
 
 export function PatchCadence() {
   return (
-    <>
-      {groupByMajorVersion.map((majorGroup, groupIndex) => {
-        const majorVersion = majorGroup[0].patch.split('.')[0];
+    <TableWrapper>
+      <caption className="text-left text-xs text-gray-500 dark:text-gray-400">
+        ~ estimated release date
+      </caption>
+      <thead>
+        <tr className={edgePadding}>
+          <th>Patch</th>
+          <th>Released</th>
+          <th className="text-right">Gap</th>
+        </tr>
+      </thead>
 
-        return (
-          <section key={groupIndex}>
-            <h2>Patch {majorVersion}.x</h2>
+      {[...newestFirstByExpansion].map(([major, expansion]) => (
+        <tbody key={major} className="group">
+          <tr className={clsx(edgePadding, 'border-b-gray-400 dark:border-b-gray-500')}>
+            <th
+              colSpan={3}
+              scope="colgroup"
+              className="pt-8 pb-1.5 text-left text-lg font-bold group-first-of-type:pt-3"
+            >
+              {EXPANSIONS[major] ?? 'Unknown'}{' '}
+              <span className="font-normal text-gray-500 dark:text-gray-400">{major}.x</span>
+            </th>
+          </tr>
 
-            <table>
-              <thead>
-                <tr>
-                  <th>Patch</th>
-                  <th>Announcement</th>
-                  <th>Release Date</th>
-                  <th>Since Last Release</th>
-                  <th>Since Last Minor</th>
+          {[...Map.groupBy(expansion, (release) => release.minor)].map(([minor, cycle]) => {
+            const start = cycle[cycle.length - 1];
+
+            return (
+              <Fragment key={minor}>
+                <tr className={edgePadding}>
+                  <th
+                    colSpan={3}
+                    scope="colgroup"
+                    className="pt-3 pb-1 text-left text-xs font-normal text-gray-500 dark:text-gray-400"
+                  >
+                    <span className="font-semibold text-gray-700 dark:text-gray-300">
+                      {major}.{minor}
+                    </span>
+                    {start.weeksSinceLastMinor !== null && (
+                      <>
+                        {' | '}
+                        {start.estimated && '~'}
+                        {start.weeksSinceLastMinor}w after {major}.{minor - 1}
+                      </>
+                    )}
+                  </th>
                 </tr>
-              </thead>
 
-              <tbody>
-                {majorGroup.map((patch, index) => {
-                  let previous = majorGroup[index + 1];
-
-                  if (previous === undefined) {
-                    previous = groupByMajorVersion[groupIndex + 1]?.[0];
-                  }
-
-                  return (
-                    <tr key={patch.patch}>
-                      <td>
-                        <a
-                          href={`https://warcraft.wiki.gg/wiki/Patch_${patch.patch}`}
-                          target="_blank"
-                        >
-                          {patch.patch}
-                        </a>
-                      </td>
-
-                      <td>
-                        <AnnouncementDate url={patch.url} date={patch.announcementDate} />
-                      </td>
-
-                      <td>
-                        <ReleaseDate date={patch.releaseDate} />
-                      </td>
-
-                      <td>
-                        <SinceLastRelease
-                          currentReleaseDate={patch.releaseDate}
-                          previousReleaseDate={previous?.releaseDate ?? null}
-                        />
-                      </td>
-
-                      <td>
-                        <SinceLastMinorPatch thisPatch={patch} group={majorGroup} />
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </section>
-        );
-      })}
-    </>
+                {cycle.map((release) => (
+                  <ReleaseRow
+                    key={release.patch}
+                    release={release}
+                    striped={expansion.indexOf(release) % 2 === 1}
+                  />
+                ))}
+              </Fragment>
+            );
+          })}
+        </tbody>
+      ))}
+    </TableWrapper>
   );
 }

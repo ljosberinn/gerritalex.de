@@ -1,204 +1,387 @@
 [
   {
     "patch": "13.0.0",
-    "releaseDate": "?2027-07-27",
+    "name": null,
+    "releaseDate": "?2027-07-13",
     "announcementDate": null,
     "url": null
   },
   {
     "patch": "12.2.7",
-    "releaseDate": "?2027-06-08",
+    "name": null,
+    "releaseDate": "?2027-05-18",
     "announcementDate": null,
     "url": null
   },
   {
     "patch": "12.2.5",
-    "releaseDate": "?2027-04-13",
+    "name": null,
+    "releaseDate": "?2027-03-23",
     "announcementDate": null,
     "url": null
   },
   {
     "patch": "12.2.0",
+    "name": "Eclipse",
     "releaseDate": "?2027-01-26",
     "announcementDate": null,
     "url": null
   },
   {
     "patch": "12.1.7",
+    "name": "Echoes of the Worldcore",
     "releaseDate": "2026-12-01",
     "announcementDate": "2026-11-17",
     "url": "https://www.wowhead.com/news/talebound-releases-on-december-1st-patch-12-1-7-383907"
   },
   {
     "patch": "12.1.5",
+    "name": "The Promise of Tomorrow",
     "releaseDate": "2026-10-13",
     "announcementDate": "2026-09-29",
     "url": "https://www.wowhead.com/news/midnight-patch-12-1-5-releases-on-october-13th-world-of-warcraft-blizzard-news-383171"
   },
   {
-    "patch": "12.1",
+    "patch": "12.1.0",
+    "name": "Curse of Ula'tek",
     "releaseDate": "2026-08-11",
     "announcementDate": "2026-07-28",
     "url": "https://www.wowhead.com/news/midnight-season-2-launches-august-18th-382287"
   },
   {
     "patch": "12.0.7",
+    "name": "Revelations",
     "releaseDate": "2026-06-16",
     "announcementDate": "2026-06-03",
     "url": "https://www.wowhead.com/news/patch-12-0-7-release-on-june-16-381783"
   },
   {
     "patch": "12.0.5",
+    "name": "Lingering Shadows",
     "releaseDate": "2026-04-21",
     "announcementDate": "2026-04-09",
     "url": "https://www.wowhead.com/news/midnight-patch-12-0-5-releases-april-21st-381173"
   },
   {
     "patch": "12.0.1",
+    "name": null,
     "releaseDate": "2026-02-10",
-    "announcementDate": "2025-11-26",
-    "url": "https://www.wowhead.com/news/midnight-releases-march-2nd-2026-blizzard-announcement-trailer-379423"
+    "announcementDate": "2026-02-04",
+    "url": "https://www.wowhead.com/news/more-class-changes-and-ui-improvements-are-coming-with-patch-12-0-1-on-february-380264"
   },
   {
     "patch": "12.0.0",
+    "name": null,
     "releaseDate": "2026-01-20",
     "announcementDate": "2025-12-18",
     "url": "https://www.wowhead.com/news/devourer-demon-hunter-releases-with-the-midnight-pre-patch-on-january-20th-379723"
   },
   {
     "patch": "11.2.7",
+    "name": "The Warning",
     "releaseDate": "2025-12-02",
     "announcementDate": "2025-11-12",
     "url": "https://www.wowhead.com/news/patch-11-2-7-release-date-is-december-2nd-379251"
   },
   {
     "patch": "11.2.5",
+    "name": null,
     "releaseDate": "2025-10-07",
-    "announcementDate": "2025-11-12",
+    "announcementDate": "2025-09-17",
     "url": "https://www.wowhead.com/news/patch-11-2-5-releases-october-7th-legion-remix-release-date-378543"
   },
   {
     "patch": "11.2.0",
+    "name": "Ghosts of K'aresh",
     "releaseDate": "2025-08-05",
     "announcementDate": "2025-07-07",
     "url": "https://www.wowhead.com/news/patch-11-2-ghosts-of-k-aresh-releases-august-5th-377658"
   },
   {
     "patch": "11.1.7",
+    "name": "Legacy of Arathor",
     "releaseDate": "2025-06-17",
     "announcementDate": "2025-06-02",
     "url": "https://www.wowhead.com/news/patch-11-1-7-release-date-is-june-17th-377115"
   },
   {
     "patch": "11.1.5",
+    "name": null,
     "releaseDate": "2025-04-22",
     "announcementDate": "2025-04-08",
     "url": "https://www.wowhead.com/news/patch-11-1-5-release-date-is-april-22nd-376279"
   },
   {
     "patch": "11.1.0",
+    "name": "Undermine(d)",
     "releaseDate": "2025-02-25",
     "announcementDate": "2025-02-11",
     "url": "https://www.wowhead.com/news/patch-11-1-undermine-d-release-date-is-february-25-370014"
   },
   {
     "patch": "11.0.7",
+    "name": "Siren Isle",
     "releaseDate": "2024-12-17",
     "announcementDate": "2024-11-13",
     "url": "https://www.wowhead.com/news/patch-11-0-7-siren-isle-release-date-is-december-17th-350494"
   },
   {
     "patch": "11.0.5",
+    "name": null,
     "releaseDate": "2024-10-22",
     "announcementDate": "2024-10-08",
     "url": "https://www.wowhead.com/news/patch-11-0-5-20th-anniversary-celebration-release-date-is-october-22nd-347708"
   },
-  { "patch": "11.0.2", "releaseDate": "2024-08-13", "announcementDate": null, "url": null },
-  { "patch": "11.0.0", "releaseDate": "2024-07-23", "announcementDate": null, "url": null },
+  {
+    "patch": "11.0.2",
+    "name": null,
+    "releaseDate": "2024-08-13",
+    "announcementDate": null,
+    "url": null
+  },
+  {
+    "patch": "11.0.0",
+    "name": null,
+    "releaseDate": "2024-07-23",
+    "announcementDate": null,
+    "url": null
+  },
   {
     "patch": "10.2.7",
+    "name": "Dark Heart",
     "releaseDate": "2024-05-07",
     "announcementDate": "2024-04-22",
     "url": "https://www.wowhead.com/news/patch-10-2-7-dark-heart-releases-on-may-7th-338926"
   },
   {
+    "patch": "10.2.6",
+    "name": "Plunderstorm",
+    "releaseDate": "2024-03-19",
+    "announcementDate": "2024-03-14",
+    "url": "https://www.wowhead.com/news/dragonflight-development-update-patch-10-2-6-arrives-march-19th-338074"
+  },
+  {
     "patch": "10.2.5",
+    "name": "Seeds of Renewal",
     "releaseDate": "2024-01-16",
     "announcementDate": "2024-01-02",
     "url": "https://www.wowhead.com/news/patch-10-2-5-seeds-of-renewal-launches-january-16-content-overview-337094"
   },
   {
     "patch": "10.2.0",
+    "name": "Guardians of the Dream",
     "releaseDate": "2023-11-07",
     "announcementDate": "2023-10-16",
     "url": "https://www.wowhead.com/news/patch-10-2-guardians-of-the-dream-launches-on-november-7th-335528"
   },
   {
     "patch": "10.1.7",
+    "name": "Fury Incarnate",
     "releaseDate": "2023-09-05",
     "announcementDate": "2023-08-07",
     "url": "https://www.wowhead.com/news/this-week-in-wow-august-7-2023-patch-10-1-7-release-date-classic-hardcore-334477"
   },
   {
     "patch": "10.1.5",
+    "name": "Fractures in Time",
     "releaseDate": "2023-07-11",
     "announcementDate": "2023-06-20",
     "url": "https://www.wowhead.com/news/patch-10-1-5-fractures-in-time-launches-july-11-333581"
   },
   {
     "patch": "10.1.0",
+    "name": "Embers of Neltharion",
     "releaseDate": "2023-05-02",
     "announcementDate": "2023-04-03",
     "url": "https://www.wowhead.com/news/patch-10-1-embers-of-neltharion-goes-live-on-may-2nd-332273"
   },
   {
     "patch": "10.0.7",
+    "name": null,
     "releaseDate": "2023-03-21",
     "announcementDate": "2023-03-08",
     "url": "https://www.wowhead.com/news/dragonflight-patch-10-0-7-content-update-is-coming-soon-331639"
   },
   {
     "patch": "10.0.5",
+    "name": null,
     "releaseDate": "2023-01-24",
     "announcementDate": "2023-01-12",
     "url": "https://www.wowhead.com/news/dragonflight-patch-10-0-5-arrives-january-24th-na-25th-eu-330946"
   },
-  { "patch": "10.0.2", "releaseDate": "2022-11-15", "announcementDate": null, "url": null },
-  { "patch": "10.0.0", "releaseDate": "2022-10-25", "announcementDate": null, "url": null },
+  {
+    "patch": "10.0.2",
+    "name": null,
+    "releaseDate": "2022-11-15",
+    "announcementDate": null,
+    "url": null
+  },
+  {
+    "patch": "10.0.0",
+    "name": null,
+    "releaseDate": "2022-10-25",
+    "announcementDate": null,
+    "url": null
+  },
   {
     "patch": "9.2.7",
+    "name": null,
     "releaseDate": "2022-08-16",
     "announcementDate": "2022-08-11",
     "url": "https://www.wowhead.com/news/shadowlands-patch-9-2-7-arrives-august-16th-official-patch-notes-328298"
   },
   {
     "patch": "9.2.5",
+    "name": null,
     "releaseDate": "2022-05-31",
     "announcementDate": "2022-05-25",
     "url": "https://www.wowhead.com/news/shadowlands-patch-9-2-5-releases-on-may-31st-327162"
   },
   {
     "patch": "9.2.0",
+    "name": "Eternity's End",
     "releaseDate": "2022-02-22",
     "announcementDate": "2022-02-10",
     "url": "https://www.wowhead.com/news/shadowlands-patch-9-2-eternitys-end-releases-on-february-22nd-na-february-23rd-325919"
   },
   {
     "patch": "9.1.5",
+    "name": null,
     "releaseDate": "2021-11-02",
     "announcementDate": "2021-10-21",
     "url": "https://www.wowhead.com/news/patch-9-1-5-release-date-is-november-2nd-us-november-3rd-eu-324585"
   },
   {
     "patch": "9.1.0",
+    "name": "Chains of Domination",
     "releaseDate": "2021-06-29",
     "announcementDate": "2021-06-17",
     "url": "https://www.wowhead.com/news/shadowlands-patch-9-1-chains-of-domination-releases-on-june-29th-na-june-30th-eu-322826"
   },
   {
     "patch": "9.0.5",
+    "name": null,
     "releaseDate": "2021-03-09",
     "announcementDate": "2021-03-04",
     "url": "https://www.wowhead.com/news/shadowlands-patch-9-0-5-releases-march-9th-na-march-10th-eu-321250"
+  },
+  {
+    "patch": "9.0.2",
+    "name": null,
+    "releaseDate": "2020-11-17",
+    "announcementDate": "2020-11-12",
+    "url": "https://www.wowhead.com/news/november-12th-update-to-shadowlands-pre-expansion-patch-notes-live-on-november-319081"
+  },
+  {
+    "patch": "9.0.1",
+    "name": null,
+    "releaseDate": "2020-10-13",
+    "announcementDate": "2020-10-01",
+    "url": "https://www.wowhead.com/news/shadowlands-pre-patch-release-date-is-october-13th-318159"
+  },
+  {
+    "patch": "8.3.7",
+    "name": null,
+    "releaseDate": "2020-07-21",
+    "announcementDate": null,
+    "url": null
+  },
+  {
+    "patch": "8.3.0",
+    "name": "Visions of N'Zoth",
+    "releaseDate": "2020-01-14",
+    "announcementDate": "2019-12-19",
+    "url": "https://www.wowhead.com/news/battle-for-azeroth-patch-8-3-visions-of-nzoth-releases-on-january-14th-301852"
+  },
+  {
+    "patch": "8.2.5",
+    "name": null,
+    "releaseDate": "2019-09-24",
+    "announcementDate": "2019-09-20",
+    "url": "https://www.wowhead.com/news/patch-8-2-5-battle-for-azeroth-goes-live-september-24-us-september-25-eu-295230"
+  },
+  {
+    "patch": "8.2.0",
+    "name": "Rise of Azshara",
+    "releaseDate": "2019-06-25",
+    "announcementDate": "2019-06-18",
+    "url": "https://www.wowhead.com/news/patch-8-2-rise-of-azshara-releases-on-june-25th-292355"
+  },
+  {
+    "patch": "8.1.5",
+    "name": null,
+    "releaseDate": "2019-03-12",
+    "announcementDate": "2019-02-28",
+    "url": "https://www.wowhead.com/news/patch-8-1-5-kul-tiran-and-zandalari-troll-allied-races-coming-march-12th-290473"
+  },
+  {
+    "patch": "8.1.0",
+    "name": "Tides of Vengeance",
+    "releaseDate": "2018-12-11",
+    "announcementDate": "2018-11-02",
+    "url": "https://www.wowhead.com/news/patch-8-1-tides-of-vengeance-is-being-released-on-december-11-288369"
+  },
+  {
+    "patch": "8.0.1",
+    "name": null,
+    "releaseDate": "2018-07-17",
+    "announcementDate": "2018-07-12",
+    "url": "https://www.wowhead.com/news/battle-for-azeroth-8-0-pre-patch-coming-july-17th-285346"
+  },
+  {
+    "patch": "7.3.5",
+    "name": null,
+    "releaseDate": "2018-01-16",
+    "announcementDate": "2018-01-15",
+    "url": "https://www.wowhead.com/news/patch-7-3-5-coming-january-16th-and-patch-notes-280638"
+  },
+  {
+    "patch": "7.3.2",
+    "name": null,
+    "releaseDate": "2017-10-24",
+    "announcementDate": null,
+    "url": null
+  },
+  {
+    "patch": "7.3.0",
+    "name": "Shadows of Argus",
+    "releaseDate": "2017-08-29",
+    "announcementDate": "2017-08-23",
+    "url": "https://www.wowhead.com/news/patch-7-3-shadows-of-argus-released-on-august-29th-270475"
+  },
+  {
+    "patch": "7.2.5",
+    "name": null,
+    "releaseDate": "2017-06-13",
+    "announcementDate": "2017-06-08",
+    "url": "https://www.wowhead.com/news/patch-7-2-5-releases-on-june-13-new-legendaries-tomb-of-sargeras-black-temple-265581"
+  },
+  {
+    "patch": "7.2.0",
+    "name": "The Tomb of Sargeras",
+    "releaseDate": "2017-03-28",
+    "announcementDate": "2017-03-23",
+    "url": "https://www.wowhead.com/news/patch-7-2-live-march-28th-and-pvp-rating-cutoffs-261548"
+  },
+  {
+    "patch": "7.1.5",
+    "name": null,
+    "releaseDate": "2017-01-10",
+    "announcementDate": "2017-01-06",
+    "url": "https://www.wowhead.com/news/patch-7-1-5-arrives-on-january-10-258953"
+  },
+  {
+    "patch": "7.1.0",
+    "name": "Return to Karazhan",
+    "releaseDate": "2016-10-25",
+    "announcementDate": "2016-10-14",
+    "url": "https://www.wowhead.com/news/patch-7-1-developer-q-a-liveblog-return-to-karazhan-live-october-25th-256911"
+  },
+  {
+    "patch": "7.0.3",
+    "name": null,
+    "releaseDate": "2016-07-19",
+    "announcementDate": "2016-07-15",
+    "url": "https://www.wowhead.com/news/the-legion-pre-expansion-patch-arrives-july-19-254192"
   }
 ]
