@@ -140,7 +140,7 @@ export default async function Page(props: { params: Promise<{ slug: string[] }> 
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <div className="mx-auto max-w-4xl xl:max-w-6xl">
+      <div className="mx-auto w-full max-w-4xl xl:max-w-6xl">
         <Layout content={mainContent} authorDetails={authorDetails} next={next} prev={prev}>
           <MDXContent code={post.mdx} components={components} toc={post.toc} />
         </Layout>
