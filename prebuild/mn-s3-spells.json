@@ -14,7 +14,12 @@
     "iron-docks": {
       "name": "Iron Docks",
       "icon": "achievement_dungeon_blackrockdocks",
-      "encounters": []
+      "encounters": [
+        "Fleshrender Nok'gar",
+        "Grimrail Enforcers",
+        "Oshir",
+        "Skulloc, Son of Gruul"
+      ]
     },
     "magisters-terrace": {
       "name": "Magisters' Terrace",
@@ -29,7 +34,11 @@
     "maisara-caverns": {
       "name": "Maisara Caverns",
       "icon": "inv_achievement_dungeon_maisarahills",
-      "encounters": []
+      "encounters": [
+        "Muro'jin and Nekraxx",
+        "Vordaza",
+        "Rak'tul, Vessel of Souls"
+      ]
     },
     "sanguine-depths": {
       "name": "Sanguine Depths",
@@ -44,12 +53,22 @@
     "the-stonecore": {
       "name": "The Stonecore",
       "icon": "achievement_dungeon_deepholm",
-      "encounters": []
+      "encounters": [
+        "Corborus",
+        "Slabhide",
+        "Ozruk",
+        "High Priestess Azil"
+      ]
     },
     "the-underrot": {
       "name": "The Underrot",
       "icon": "achievement_dungeon_underrot",
-      "encounters": []
+      "encounters": [
+        "Elder Leaxa",
+        "Cragmaw the Infested",
+        "Sporecaller Zancha",
+        "Unbound Abomination"
+      ]
     },
     "thraegars-stand": {
       "name": "Thraegar's Stand",
@@ -106,6 +125,323 @@
     }
   },
   "spells": [
+    {
+      "id": 163740,
+      "name": "Tainted Blood",
+      "icon": "spell_yorsahj_bloodboil_yellow",
+      "source": "iron-docks",
+      "type": "grimrail-enforcers",
+      "aoe": true,
+      "dispelType": "disease",
+      "interruptible": true
+    },
+    {
+      "id": 164628,
+      "name": "Burning Arrows",
+      "icon": "inv_flaming_splinter",
+      "source": "iron-docks",
+      "type": "fleshrender-nokgar",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 81279,
+              "kind": "npc",
+              "children": "Grom'kar Flameslinger"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 168227,
+      "name": "Gronn Smash",
+      "icon": "ability_smash",
+      "source": "iron-docks",
+      "type": "skulloc-son-of-gruul",
+      "aoe": true
+    },
+    {
+      "id": 168390,
+      "name": "Cannon Barrage",
+      "icon": "ability_vehicle_siegeenginecannon",
+      "source": "iron-docks",
+      "type": "skulloc-son-of-gruul",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 168540,
+      "name": "Cannon Barrage",
+      "icon": "inv_ammo_firetar",
+      "source": "iron-docks",
+      "type": "grimrail-enforcers-trash",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 173112,
+      "name": "Hatchet Toss",
+      "icon": "inv_axe_05",
+      "source": "iron-docks",
+      "type": "grimrail-enforcers-trash",
+      "dispelType": "bleed",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83697,
+              "kind": "npc",
+              "children": "Grom'kar Deckhand"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83762,
+              "kind": "npc",
+              "children": "Grom'kar Deckhand"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 173135,
+      "name": "Thundering Stomp",
+      "icon": "spell_shaman_earthquake",
+      "source": "iron-docks",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83578,
+              "kind": "npc",
+              "children": "Ogron Laborer"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83761,
+              "kind": "npc",
+              "children": "Ogron Laborer"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 259720,
+      "name": "Upheaval",
+      "icon": "ability_earthen_pillar",
+      "source": "the-underrot",
+      "type": "unbound-abomination",
+      "aoe": true
+    },
+    {
+      "id": 260334,
+      "name": "Tantrum",
+      "icon": "inv_bloodtrollbeast_mount_pale",
+      "source": "the-underrot",
+      "type": "cragmaw-the-infested",
+      "aoe": true
+    },
+    {
+      "id": 260455,
+      "name": "Serrated Fangs",
+      "icon": "inv_misc_monsterfang_02",
+      "source": "the-underrot",
+      "type": "cragmaw-the-infested",
+      "dispelType": "bleed",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 132051,
+              "kind": "npc",
+              "children": "Blood Tick"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 260793,
+      "name": "Indigestion",
+      "icon": "inv_artifact_bloodoftheassassinated",
+      "source": "the-underrot",
+      "type": "cragmaw-the-infested",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 261886,
+      "name": "Sting",
+      "icon": "hunter_pvp_vipersting",
+      "source": "uldaman-legacy-of-tyr",
+      "type": "trash-multiple-locations",
+      "dispelType": "poison"
+    },
+    {
+      "id": 264757,
+      "name": "Sanguine Feast",
+      "icon": "inv_artifact_bloodoftheassassinated",
+      "source": "the-underrot",
+      "type": "elder-leaxa",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 134701,
+              "kind": "npc",
+              "children": "Blood Effigy"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 265625,
+      "name": "Dark Omen",
+      "icon": "inv_tikiman2_bloodtroll",
+      "source": "the-underrot",
+      "type": "elder-leaxa-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 133685,
+              "kind": "npc",
+              "children": "Befouled Spirit"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 266106,
+      "name": "Sonic Screech",
+      "icon": "ability_vehicle_sonicshockwave",
+      "source": "the-underrot",
+      "type": "cragmaw-the-infested-trash",
+      "aoe": true,
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 133835,
+              "kind": "npc",
+              "children": "Feral Bloodswarmer"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 266265,
+      "name": "Wicked Embrace",
+      "icon": "ability_warlock_eradication",
+      "source": "the-underrot",
+      "type": "unbound-abomination-trash",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 134284,
+              "kind": "npc",
+              "children": "Fallen Deathspeaker"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 269301,
+      "name": "Putrid Blood",
+      "icon": "ability_ironmaidens_bloodritual",
+      "source": "the-underrot",
+      "type": "unbound-abomination",
+      "aoe": true,
+      "dispelType": "disease"
+    },
+    {
+      "id": 269843,
+      "name": "Vile Expulsion",
+      "icon": "spell_deathknight_necroticplague",
+      "source": "the-underrot",
+      "type": "unbound-abomination",
+      "aoe": true
+    },
+    {
+      "id": 272457,
+      "name": "Shockwave",
+      "icon": "spell_shaman_earthquake",
+      "source": "the-underrot",
+      "type": "unbound-abomination",
+      "aoe": true
+    },
+    {
+      "id": 273226,
+      "name": "Decaying Spores",
+      "icon": "ability_creature_disease_02",
+      "source": "the-underrot",
+      "type": "unbound-abomination",
+      "dispelType": "disease"
+    },
+    {
+      "id": 278637,
+      "name": "Blood Burst",
+      "icon": "ability_deathwing_bloodcorruption_earth",
+      "source": "the-underrot",
+      "type": "cragmaw-the-infested",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 131402,
+              "kind": "npc",
+              "children": "Underrot Tick"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 132051,
+              "kind": "npc",
+              "children": "Blood Tick"
+            }
+          }
+        ]
+      ]
+    },
     {
       "id": 320991,
       "name": "Echoing Thrust",
@@ -555,6 +891,28 @@
       ]
     },
     {
+      "id": 451224,
+      "name": "Enveloping Shadowflame",
+      "icon": "inv_shadowflame_buff",
+      "source": "the-stonecore",
+      "type": "ozruk-trash",
+      "aoe": true,
+      "dispelType": "curse",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276004,
+              "kind": "npc",
+              "children": "Sadistic Mindbender"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 468966,
       "name": "Polymorph",
       "icon": "inv_babymanawyrm_blue",
@@ -672,6 +1030,49 @@
       "aoe": true
     },
     {
+      "id": 1228473,
+      "name": "Rock Blast",
+      "icon": "inv_jewelcrafting_livingruby_02",
+      "source": "the-stonecore",
+      "type": "corborus",
+      "aoe": true,
+      "dispelType": "bleed"
+    },
+    {
+      "id": 1229318,
+      "name": "Burrow",
+      "icon": "inv_misc_volatileearth",
+      "source": "the-stonecore",
+      "type": "corborus",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1229343,
+      "name": "Quake",
+      "icon": "ability_earthenfury_giftofearth",
+      "source": "the-stonecore",
+      "type": "corborus",
+      "aoe": true
+    },
+    {
+      "id": 1230566,
+      "name": "Petrification",
+      "icon": "trade_archaeology_druidprieststatueset",
+      "source": "the-stonecore",
+      "type": "ozruk",
+      "aoe": true
+    },
+    {
+      "id": 1243900,
+      "name": "Fetid Quillstorm",
+      "icon": "inv_icon_feather03e",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
       "id": 1244985,
       "name": "Arcane Volley",
       "icon": "ability_socererking_arcanereplication_nightborne",
@@ -722,6 +1123,15 @@
       "aoe": true
     },
     {
+      "id": 1246666,
+      "name": "Infected Pinions",
+      "icon": "spell_deathknight_necroticplague",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx",
+      "aoe": true,
+      "dispelType": "disease"
+    },
+    {
       "id": 1248219,
       "name": "Void Bomb",
       "icon": "spell_shadow_shadowfury",
@@ -751,6 +1161,49 @@
       "dispelType": "magic"
     },
     {
+      "id": 1248879,
+      "name": "Deathgorged Vessel",
+      "icon": "spell_necro_deathlyecho",
+      "source": "maisara-caverns",
+      "type": "raktul-vessel-of-souls",
+      "aoe": true
+    },
+    {
+      "id": 1248980,
+      "name": "Volatile Essence",
+      "icon": "spell_necro_deathsknell",
+      "source": "maisara-caverns",
+      "type": "raktul-vessel-of-souls",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1251811,
+      "name": "Final Pursuit",
+      "icon": "ability_fixated_state_red",
+      "source": "maisara-caverns",
+      "type": "vordaza",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1251813,
+      "name": "Lingering Dread",
+      "icon": "spell_necro_inevitableend",
+      "source": "maisara-caverns",
+      "type": "vordaza",
+      "aoe": true
+    },
+    {
+      "id": 1252704,
+      "name": "Crush Souls",
+      "icon": "ability_maldraxxus_priest",
+      "source": "maisara-caverns",
+      "type": "raktul-vessel-of-souls",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
       "id": 1252909,
       "name": "Arcane Blade",
       "icon": "spell_deathknight_spelldeflection",
@@ -770,6 +1223,28 @@
           }
         ]
       ]
+    },
+    {
+      "id": 1254175,
+      "name": "Cries of the Fallen",
+      "icon": "spell_shadow_soulleech_3",
+      "source": "maisara-caverns",
+      "type": "raktul-vessel-of-souls",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 251639,
+              "kind": "npc",
+              "children": "Lost Soul"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
     },
     {
       "id": 1254306,
@@ -811,6 +1286,14 @@
               "id": 234486,
               "kind": "npc",
               "children": "Lightward Healer"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 234124,
+              "kind": "npc",
+              "children": "Sunblade Enforcer"
             }
           }
         ]
@@ -859,6 +1342,503 @@
       ]
     },
     {
+      "id": 1255765,
+      "name": "Blood Frenzy",
+      "icon": "warrior_talent_icon_furyintheblood",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "dispelType": "enrage",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 248684,
+              "kind": "npc",
+              "children": "Frenzied Berserker"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1256008,
+      "name": "Hex",
+      "icon": "spell_shaman_hex",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "dispelType": "magic",
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 248685,
+              "kind": "npc",
+              "children": "Ritual Hexxer"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1256047,
+      "name": "Deafening Roar",
+      "icon": "ability_druid_challangingroar",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 248678,
+              "kind": "npc",
+              "children": "Hulking Juggernaut"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1256059,
+      "name": "Rending Gore",
+      "icon": "ability_skeer_bloodletting",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "dispelType": "bleed",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 248678,
+              "kind": "npc",
+              "children": "Hulking Juggernaut"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1256247,
+      "name": "Fetid Quillstorm",
+      "icon": "inv_icon_feather03e",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1257160,
+      "name": "Rain of Toads",
+      "icon": "inv_pet_toad_green",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 248686,
+              "kind": "npc",
+              "children": "Dread Souleater"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1257164,
+      "name": "Vile Potatoad",
+      "icon": "inv_pet_toad_brown",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1257666,
+      "name": "Decrepify",
+      "icon": "ability_creature_cursed_03",
+      "source": "maisara-caverns",
+      "type": "vordaza-trash",
+      "dispelType": "curse",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 249024,
+              "kind": "npc",
+              "children": "Hollow Soulrender"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1257680,
+      "name": "Decrepify",
+      "icon": "ability_creature_cursed_03",
+      "source": "maisara-caverns",
+      "type": "vordaza-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 249024,
+              "kind": "npc",
+              "children": "Hollow Soulrender"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1257782,
+      "name": "Shredding Talons",
+      "icon": "inv_misc_raptortalon_fel",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 249020,
+              "kind": "npc",
+              "children": "Hexbound Eagle"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1257895,
+      "name": "Ancestral Crush",
+      "icon": "spell_necro_deathsknell",
+      "source": "maisara-caverns",
+      "type": "vordaza-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 249030,
+              "kind": "npc",
+              "children": "Restless Gnarldin"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1258482,
+      "name": "Searing Presence",
+      "icon": "inv_elemental_primal_fire",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 253302,
+              "kind": "npc",
+              "children": "Hex Guardian"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1258823,
+      "name": "Ritual Firebrand",
+      "icon": "spell_fire_felflamering_red",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 253302,
+              "kind": "npc",
+              "children": "Hex Guardian"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1259183,
+      "name": "Piercing Screech",
+      "icon": "inv_sonic_missile",
+      "source": "maisara-caverns",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 253473,
+              "kind": "npc",
+              "children": "Gloomwing Bat"
+            }
+          }
+        ]
+      ],
+      "interruptible": true
+    },
+    {
+      "id": 1259255,
+      "name": "Spirit Rend",
+      "icon": "spell_broker_missile",
+      "source": "maisara-caverns",
+      "type": "trash-multiple-locations",
+      "dispelType": "magic",
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 249036,
+              "kind": "npc",
+              "children": "Tormented Shade"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1259274,
+      "name": "Spectral Strikes",
+      "icon": "spell_necro_deathlyecho",
+      "source": "maisara-caverns",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 249025,
+              "kind": "npc",
+              "children": "Bound Defender"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 249030,
+              "kind": "npc",
+              "children": "Restless Gnarldin"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1259664,
+      "name": "Soulstorms",
+      "icon": "spell_animamaldraxxus_nova",
+      "source": "maisara-caverns",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 249025,
+              "kind": "npc",
+              "children": "Bound Defender"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1259713,
+      "name": "Rended Soul",
+      "icon": "spell_warlock_soulburn",
+      "source": "maisara-caverns",
+      "type": "vordaza-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 253647,
+              "kind": "npc",
+              "children": "Lost Soul"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 251639,
+              "kind": "npc",
+              "children": "Lost Soul"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1259777,
+      "name": "Umbral Vortex",
+      "icon": "ability_rogue_envelopingshadows",
+      "source": "maisara-caverns",
+      "type": "vordaza-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 253683,
+              "kind": "npc",
+              "children": "Rokh'zal"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1259810,
+      "name": "Shattered Totem",
+      "icon": "spell_totem_wardofdraining",
+      "source": "maisara-caverns",
+      "type": "raktul-vessel-of-souls",
+      "aoe": true
+    },
+    {
+      "id": 1259887,
+      "name": "Ritual Drums",
+      "icon": "inv_leatherworking_drumsofthemaestrom",
+      "source": "maisara-caverns",
+      "type": "raktul-vessel-of-souls-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 253458,
+              "kind": "npc",
+              "children": "Zaib'yan"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1260648,
+      "name": "Barrage",
+      "icon": "ability_hunter_rapidregeneration",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx",
+      "aoe": true
+    },
+    {
+      "id": 1260709,
+      "name": "Vilebranch Sting",
+      "icon": "ability_hunter_potentvenom",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx",
+      "dispelType": "magic"
+    },
+    {
+      "id": 1262411,
+      "name": "Ritual Firebrand",
+      "icon": "spell_fire_felflamering_red",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 253302,
+              "kind": "npc",
+              "children": "Hex Guardian"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1262900,
+      "name": "Ritual Drums",
+      "icon": "inv_leatherworking_drumsofthemaestrom",
+      "source": "maisara-caverns",
+      "type": "raktul-vessel-of-souls-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 253458,
+              "kind": "npc",
+              "children": "Zaib'yan"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1263735,
+      "name": "Necrotic Convergence",
+      "icon": "spell_necro_chillofdeath",
+      "source": "maisara-caverns",
+      "type": "vordaza",
+      "aoe": true,
+      "interruptible": true
+    },
+    {
       "id": 1264693,
       "name": "Terror Wave",
       "icon": "spell_shadow_deathscream",
@@ -902,6 +1882,14 @@
       ]
     },
     {
+      "id": 1264989,
+      "name": "Withering Miasma",
+      "icon": "ability_priest_touchofdecay",
+      "source": "maisara-caverns",
+      "type": "vordaza",
+      "aoe": true
+    },
+    {
       "id": 1265561,
       "name": "Arcane Blade",
       "icon": "spell_deathknight_spelldeflection",
@@ -923,6 +1911,28 @@
       ]
     },
     {
+      "id": 1265832,
+      "name": "Shadow Burst",
+      "icon": "spell_shadow_shadowfury",
+      "source": "maisara-caverns",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 254740,
+              "kind": "npc",
+              "children": "Umbral Shadowbinder"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
       "id": 1265938,
       "name": "Void Blast",
       "icon": "inv_cosmicvoid_missile",
@@ -930,6 +1940,78 @@
       "type": "trash-multiple-locations",
       "aoe": true,
       "avoidable": true
+    },
+    {
+      "id": 1266381,
+      "name": "Hooked Snare",
+      "icon": "inv_fishing_nethooks01",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx-trash",
+      "dispelType": "bleed",
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 242964,
+              "kind": "npc",
+              "children": "Keen Headhunter"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1266488,
+      "name": "Open Wound",
+      "icon": "ability_hunter_laceration",
+      "source": "maisara-caverns",
+      "type": "murojin-and-nekraxx",
+      "dispelType": "bleed"
+    },
+    {
+      "id": 1270079,
+      "name": "Grim Ward",
+      "icon": "spell_shadow_grimward",
+      "source": "maisara-caverns",
+      "type": "trash-multiple-locations",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 248690,
+              "kind": "npc",
+              "children": "Grim Skirmisher"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1270085,
+      "name": "Grim Ward",
+      "icon": "spell_shadow_grimward",
+      "source": "maisara-caverns",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 248690,
+              "kind": "npc",
+              "children": "Grim Skirmisher"
+            }
+          }
+        ]
+      ]
     },
     {
       "id": 1279995,
@@ -1004,6 +2086,43 @@
       ]
     },
     {
+      "id": 1284627,
+      "name": "Umbral Splinters",
+      "icon": "inv_enchanting_80_umbrashard",
+      "source": "magisters-terrace",
+      "type": "degentrius",
+      "dispelType": "magic"
+    },
+    {
+      "id": 1284633,
+      "name": "Stygian Ichor",
+      "icon": "inv_cosmicvoid_groundstate",
+      "source": "magisters-terrace",
+      "type": "degentrius",
+      "aoe": true
+    },
+    {
+      "id": 1289647,
+      "name": "Volatile Infusion",
+      "icon": "inv_artifact_powerofthedarkside",
+      "source": "magisters-terrace",
+      "type": "gemellus-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 241354,
+              "kind": "npc",
+              "children": "Void-Infused Brightscale"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1320229,
       "name": "Severing Smash",
       "icon": "ability_argus_soulburst",
@@ -1058,6 +2177,31 @@
       "aoe": true
     },
     {
+      "id": 1321878,
+      "name": "Massive Cleave",
+      "icon": "inv_polearm_2h_cleaver_c_01",
+      "source": "iron-docks",
+      "type": "fleshrender-nokgar",
+      "aoe": true
+    },
+    {
+      "id": 1321891,
+      "name": "Vicious Swing",
+      "icon": "warrior_talent_icon_mastercleaver",
+      "source": "iron-docks",
+      "type": "fleshrender-nokgar",
+      "aoe": true
+    },
+    {
+      "id": 1321895,
+      "name": "Savage Leap",
+      "icon": "ability_mount_blackdirewolf",
+      "source": "iron-docks",
+      "type": "fleshrender-nokgar",
+      "aoe": true,
+      "dispelType": "bleed"
+    },
+    {
       "id": 1321963,
       "name": "Throw Trap",
       "icon": "ability_hunter_traplauncher",
@@ -1080,6 +2224,14 @@
       "avoidable": true
     },
     {
+      "id": 1321966,
+      "name": "Flaming Slash",
+      "icon": "8243132",
+      "source": "iron-docks",
+      "type": "grimrail-enforcers",
+      "aoe": true
+    },
+    {
       "id": 1321974,
       "name": "Sanctified Eruption",
       "icon": "spell_animarevendreth_wave",
@@ -1099,6 +2251,36 @@
           }
         ]
       ]
+    },
+    {
+      "id": 1321987,
+      "name": "Fiery Cyclone",
+      "icon": "spell_shaman_stormearthfire",
+      "source": "iron-docks",
+      "type": "grimrail-enforcers",
+      "aoe": true
+    },
+    {
+      "id": 1321997,
+      "name": "Targeted Destruction",
+      "icon": "inv_misc_bomb_04",
+      "source": "iron-docks",
+      "type": "grimrail-enforcers",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 80875,
+              "kind": "npc",
+              "children": "Bombsquad"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
     },
     {
       "id": 1322104,
@@ -1165,6 +2347,14 @@
       ]
     },
     {
+      "id": 1322330,
+      "name": "Deafening Roar",
+      "icon": "inv_sonic_missile",
+      "source": "iron-docks",
+      "type": "oshir",
+      "aoe": true
+    },
+    {
       "id": 1322369,
       "name": "Overseer's Chains",
       "icon": "ability_deathknight_deathchain",
@@ -1184,6 +2374,14 @@
           }
         ]
       ]
+    },
+    {
+      "id": 1322479,
+      "name": "Massive Fists",
+      "icon": "inv_fellessergronnmount_dark",
+      "source": "iron-docks",
+      "type": "skulloc-son-of-gruul",
+      "aoe": true
     },
     {
       "id": 1322506,
@@ -1293,6 +2491,137 @@
       ]
     },
     {
+      "id": 1322772,
+      "name": "Explosive Shot",
+      "icon": "inv_musket_03",
+      "source": "iron-docks",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 86809,
+              "kind": "npc",
+              "children": "Grom'kar Incinerator"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1322806,
+      "name": "Bomb Toss",
+      "icon": "inv_misc_bomb_02",
+      "source": "iron-docks",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 81432,
+              "kind": "npc",
+              "children": "Grom'kar Technician"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83763,
+              "kind": "npc",
+              "children": "Grom'kar Technician"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1322822,
+      "name": "Heavy Slams",
+      "icon": "inv_11_arenaboss_conductionslam",
+      "source": "iron-docks",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83578,
+              "kind": "npc",
+              "children": "Ogron Laborer"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83761,
+              "kind": "npc",
+              "children": "Ogron Laborer"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1322844,
+      "name": "Ground Pound",
+      "icon": "spell_nature_earthquake",
+      "source": "iron-docks",
+      "type": "grimrail-enforcers-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83578,
+              "kind": "npc",
+              "children": "Ogron Laborer"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83761,
+              "kind": "npc",
+              "children": "Ogron Laborer"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1322855,
+      "name": "Numbing Spear",
+      "icon": "spell_hunter_exoticmunitions_poisoned",
+      "source": "iron-docks",
+      "type": "oshir-trash",
+      "dispelType": "poison",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83390,
+              "kind": "npc",
+              "children": "Thunderlord Wrangler"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1322953,
       "name": "Sanguine Aegis",
       "icon": "ability_deathknight_sanguinfortitude",
@@ -1335,11 +2664,738 @@
       ]
     },
     {
+      "id": 1323142,
+      "name": "Erupting Roar",
+      "icon": "inv_jewelcrafting_seasprayemerald_01",
+      "source": "the-stonecore",
+      "type": "slabhide",
+      "aoe": true
+    },
+    {
+      "id": 1323344,
+      "name": "Searing Shards",
+      "icon": "spell_fire_ragnaros_lavabolt",
+      "source": "the-stonecore",
+      "type": "high-priestess-azil",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1323549,
+      "name": "Shadowflame Conflagration",
+      "icon": "inv_shadowflame_groundstate",
+      "source": "the-stonecore",
+      "type": "high-priestess-azil",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1323573,
+      "name": "Searing Curse",
+      "icon": "inv_shadowflame_debuff",
+      "source": "the-stonecore",
+      "type": "high-priestess-azil",
+      "dispelType": "curse"
+    },
+    {
+      "id": 1323693,
+      "name": "Scorching Heat",
+      "icon": "inv_shadowflame_nova",
+      "source": "the-stonecore",
+      "type": "high-priestess-azil",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 277288,
+              "kind": "npc",
+              "children": "Twilight Fanatic"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1323704,
+      "name": "Flames of Ascension",
+      "icon": "inv_shadowflame_missile",
+      "source": "the-stonecore",
+      "type": "high-priestess-azil",
+      "aoe": true
+    },
+    {
+      "id": 1323947,
+      "name": "Quaking Earth",
+      "icon": "ability_earthenfury_giftofearth",
+      "source": "the-stonecore",
+      "type": "ozruk",
+      "aoe": true
+    },
+    {
+      "id": 1324135,
+      "name": "Bestial Roar",
+      "icon": "ability_druid_challangingroar",
+      "source": "iron-docks",
+      "type": "oshir-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83390,
+              "kind": "npc",
+              "children": "Thunderlord Wrangler"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1324574,
+      "name": "Earth Shock",
+      "icon": "spell_nature_earthshock",
+      "source": "iron-docks",
+      "type": "trash-multiple-locations",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 277089,
+              "kind": "npc",
+              "children": "Fervent Shaman"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1324610,
+      "name": "Lava Spit",
+      "icon": "spell_shaman_lavasurge",
+      "source": "iron-docks",
+      "type": "oshir-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83389,
+              "kind": "npc",
+              "children": "Ironwing Flamespitter"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1324702,
+      "name": "Iron Siege Bomb",
+      "icon": "8243098",
+      "source": "iron-docks",
+      "type": "skulloc-son-of-gruul",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1324703,
+      "name": "Triggered Explosion",
+      "icon": "spell_shaman_firenova",
+      "source": "iron-docks",
+      "type": "skulloc-son-of-gruul",
+      "aoe": true
+    },
+    {
+      "id": 1324724,
+      "name": "Crushing Slam",
+      "icon": "ability_heroicleap",
+      "source": "iron-docks",
+      "type": "skulloc-son-of-gruul",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1324807,
+      "name": "Falling Boulder",
+      "icon": "inv_stone_09",
+      "source": "the-stonecore",
+      "type": "ozruk",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1324942,
+      "name": "Shattering Slam",
+      "icon": "ability_evoker_seismicslam",
+      "source": "the-stonecore",
+      "type": "ozruk",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1324988,
+      "name": "Erupting Roar",
+      "icon": "inv_azeritecrystaldragonmount_green",
+      "source": "the-stonecore",
+      "type": "slabhide",
+      "aoe": true
+    },
+    {
+      "id": 1325003,
+      "name": "Rupture",
+      "icon": "ability_deathwing_bloodcorruption_earth",
+      "source": "the-stonecore",
+      "type": "slabhide",
+      "dispelType": "bleed"
+    },
+    {
+      "id": 1325424,
+      "name": "Raging Slam",
+      "icon": "spell_nature_earthelemental_totem",
+      "source": "the-stonecore",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 43662,
+              "kind": "npc",
+              "children": "Unbound Earth Rager"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1325439,
+      "name": "Quaking Stomp",
+      "icon": "ability_earthen_pillar",
+      "source": "the-stonecore",
+      "type": "slabhide-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 42810,
+              "kind": "npc",
+              "children": "Crystalspawn Giant"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1325565,
+      "name": "Surging Smash",
+      "icon": "ability_smash",
+      "source": "the-stonecore",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 42692,
+              "kind": "npc",
+              "children": "Stonecore Bruiser"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1325603,
+      "name": "Invoke Shadowflame",
+      "icon": "inv_shadowflame_groundstate",
+      "source": "the-stonecore",
+      "type": "ozruk-trash",
+      "aoe": true,
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 42691,
+              "kind": "npc",
+              "children": "Stonecore Rift Conjurer"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1325606,
+      "name": "Final Flame",
+      "icon": "inv_shadowflame_buff",
+      "source": "the-stonecore",
+      "type": "ozruk-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278162,
+              "kind": "npc",
+              "children": "Living Shadowflame"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1325630,
+      "name": "Scorching Heat",
+      "icon": "inv_shadowflame_nova",
+      "source": "the-stonecore",
+      "type": "high-priestess-azil-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278183,
+              "kind": "npc",
+              "children": "Avatar of Shadowflame"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 42428,
+              "kind": "npc",
+              "children": "Devout Follower"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1325647,
+      "name": "Shadowflame Conflagration",
+      "icon": "inv_shadowflame_groundstate",
+      "source": "the-stonecore",
+      "type": "high-priestess-azil-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278183,
+              "kind": "npc",
+              "children": "Avatar of Shadowflame"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 42428,
+              "kind": "npc",
+              "children": "Devout Follower"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1326028,
+      "name": "Frost Nova",
+      "icon": "spell_frost_freezingbreath",
+      "source": "the-stonecore",
+      "type": "corborus-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 43391,
+              "kind": "npc",
+              "children": "Millhouse Manastorm"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1326032,
+      "name": "Cone of Cold",
+      "icon": "spell_frost_glacier",
+      "source": "the-stonecore",
+      "type": "corborus-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278306,
+              "kind": "npc",
+              "children": "Mirror Image"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 43391,
+              "kind": "npc",
+              "children": "Millhouse Manastorm"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1326037,
+      "name": "Flamestrike",
+      "icon": "spell_fire_selfdestruct",
+      "source": "the-stonecore",
+      "type": "corborus-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278306,
+              "kind": "npc",
+              "children": "Mirror Image"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 43391,
+              "kind": "npc",
+              "children": "Millhouse Manastorm"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1326039,
+      "name": "Meteor",
+      "icon": "spell_mage_meteor",
+      "source": "the-stonecore",
+      "type": "corborus-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 43391,
+              "kind": "npc",
+              "children": "Millhouse Manastorm"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1326269,
+      "name": "Wings of Ruin",
+      "icon": "ability_racial_wingbuffet",
+      "source": "the-stonecore",
+      "type": "slabhide",
+      "aoe": true
+    },
+    {
+      "id": 1326361,
+      "name": "Ground Pound",
+      "icon": "spell_nature_earthquake",
+      "source": "the-stonecore",
+      "type": "slabhide-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 42810,
+              "kind": "npc",
+              "children": "Crystalspawn Giant"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1326776,
+      "name": "Stalagmite Eruption",
+      "icon": "ability_earthen_pillar",
+      "source": "the-stonecore",
+      "type": "slabhide-trash",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1326915,
+      "name": "Wide Swing",
+      "icon": "ability_warrior_cleave",
+      "source": "the-stonecore",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 42692,
+              "kind": "npc",
+              "children": "Stonecore Bruiser"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1327304,
+      "name": "Raging Stomp",
+      "icon": "ability_warstomp",
+      "source": "iron-docks",
+      "type": "oshir-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83392,
+              "kind": "npc",
+              "children": "Rampaging Clefthoof"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1327305,
+      "name": "Gushing Wound",
+      "icon": "spell_druid_bloodythrash",
+      "source": "iron-docks",
+      "type": "oshir-trash",
+      "dispelType": "bleed",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83392,
+              "kind": "npc",
+              "children": "Rampaging Clefthoof"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1327309,
+      "name": "Erupting Stomp",
+      "icon": "spell_nature_earthquake",
+      "source": "iron-docks",
+      "type": "oshir",
+      "aoe": true
+    },
+    {
+      "id": 1327320,
+      "name": "Rupturing Pounce",
+      "icon": "ability_druid_supriseattack",
+      "source": "iron-docks",
+      "type": "oshir",
+      "aoe": true,
+      "dispelType": "bleed"
+    },
+    {
+      "id": 1327591,
+      "name": "Blood Harvest",
+      "icon": "ability_rogue_bloodsplatter",
+      "source": "the-underrot",
+      "type": "elder-leaxa-trash",
+      "dispelType": "bleed",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 131436,
+              "kind": "npc",
+              "children": "Chosen Blood Matron"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1327656,
+      "name": "Orb of Despair",
+      "icon": "ability_deathwing_bloodcorruption_earth",
+      "source": "the-underrot",
+      "type": "elder-leaxa-trash",
+      "dispelType": "curse",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 133685,
+              "kind": "npc",
+              "children": "Befouled Spirit"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1327711,
+      "name": "Blessing of G'huun",
+      "icon": "achievement_nazmir_boss_ghuun",
+      "source": "the-underrot",
+      "type": "elder-leaxa-trash",
+      "dispelType": "magic",
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 131492,
+              "kind": "npc",
+              "children": "Devout Blood Priest"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 131436,
+              "kind": "npc",
+              "children": "Chosen Blood Matron"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 133685,
+              "kind": "npc",
+              "children": "Befouled Spirit"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 133663,
+              "kind": "npc",
+              "children": "Fanatical Headhunter"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 130909,
+              "kind": "npc",
+              "children": "Fetid Maggot"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1327764,
+      "name": "Fanatical Rage",
+      "icon": "ability_racial_bloodrage",
+      "source": "the-underrot",
+      "type": "elder-leaxa-trash",
+      "dispelType": "enrage",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 133663,
+              "kind": "npc",
+              "children": "Fanatical Headhunter"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1327783,
+      "name": "Rampant Rot",
+      "icon": "spell_shadow_plaguecloud",
+      "source": "the-underrot",
+      "type": "trash-multiple-locations",
+      "dispelType": "disease",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 130909,
+              "kind": "npc",
+              "children": "Fetid Maggot"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1327843,
+      "name": "Rot Spew",
+      "icon": "ability_creature_poison_02",
+      "source": "the-underrot",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
       "id": 1327861,
       "name": "Geovolley",
       "icon": "6bf_blackrock_nova",
       "source": "uldaman-legacy-of-tyr",
-      "type": "bromach",
+      "type": "bromach-trash",
       "aoe": true,
       "interruptible": true,
       "notes": [
@@ -1387,6 +3443,28 @@
       ]
     },
     {
+      "id": 1327927,
+      "name": "Putrefying Pollen",
+      "icon": "spell_nature_elementalshields",
+      "source": "the-underrot",
+      "type": "cragmaw-the-infested-trash",
+      "aoe": true,
+      "dispelType": "disease",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 133870,
+              "kind": "npc",
+              "children": "Diseased Lasher"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1328009,
       "name": "Cave In",
       "icon": "inv_stone_10",
@@ -1409,6 +3487,27 @@
       "avoidable": true
     },
     {
+      "id": 1328049,
+      "name": "Withering Curse",
+      "icon": "warlock_curse_shadow",
+      "source": "the-underrot",
+      "type": "unbound-abomination-trash",
+      "dispelType": "curse",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 133912,
+              "kind": "npc",
+              "children": "Bloodsworn Defiler"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1328072,
       "name": "Venom Spit",
       "icon": "ability_creature_poison_02",
@@ -1424,6 +3523,27 @@
               "id": 184303,
               "kind": "npc",
               "children": "Skittering Crawler"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1328074,
+      "name": "Sanguine Explosion",
+      "icon": "ability_deathwing_bloodcorruption_earth",
+      "source": "the-underrot",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 133912,
+              "kind": "npc",
+              "children": "Bloodsworn Defiler"
             }
           }
         ]
@@ -1470,6 +3590,28 @@
           }
         ]
       ]
+    },
+    {
+      "id": 1328186,
+      "name": "Abyssal Slam",
+      "icon": "spell_priest_voidtendrils",
+      "source": "the-underrot",
+      "type": "unbound-abomination-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278921,
+              "kind": "npc",
+              "children": "Void Tentacle"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
     },
     {
       "id": 1328192,
@@ -1583,11 +3725,36 @@
       "avoidable": true
     },
     {
+      "id": 1328533,
+      "name": "Taint of G'huun",
+      "icon": "inv_artifact_corruptedbloodofzakajz",
+      "source": "the-underrot",
+      "type": "elder-leaxa",
+      "aoe": true
+    },
+    {
+      "id": 1328535,
+      "name": "Sanguine Rupture",
+      "icon": "ability_ironmaidens_corruptedblood",
+      "source": "the-underrot",
+      "type": "elder-leaxa",
+      "aoe": true
+    },
+    {
+      "id": 1328540,
+      "name": "Tainted Explosion",
+      "icon": "ability_ironmaidens_whirlofblood",
+      "source": "the-underrot",
+      "type": "elder-leaxa",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
       "id": 1328792,
       "name": "Epoch Stomps",
       "icon": "inv_ability_holyfire_nova",
       "source": "uldaman-legacy-of-tyr",
-      "type": "trash-multiple-locations",
+      "type": "chrono-lord-deios-trash",
       "aoe": true,
       "dispelType": "magic",
       "notes": [
@@ -1609,7 +3776,7 @@
       "name": "Epoch Fragments",
       "icon": "inv_ability_holyfire_missile",
       "source": "uldaman-legacy-of-tyr",
-      "type": "trash-multiple-locations",
+      "type": "chrono-lord-deios-trash",
       "aoe": true,
       "notes": [
         [
@@ -1666,6 +3833,24 @@
       "aoe": true
     },
     {
+      "id": 1329823,
+      "name": "Stone Breath",
+      "icon": "ability_earthen_pillar",
+      "source": "the-stonecore",
+      "type": "slabhide",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1329932,
+      "name": "Shattered Stalagmite",
+      "icon": "inv_10_elementalcombinedfoozles_earth",
+      "source": "the-stonecore",
+      "type": "slabhide",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
       "id": 1330254,
       "name": "Scorching Embers",
       "icon": "ability_creature_cursed_01",
@@ -1681,6 +3866,143 @@
       "source": "uldaman-legacy-of-tyr",
       "type": "emberon",
       "aoe": true
+    },
+    {
+      "id": 1330552,
+      "name": "Mass Purge",
+      "icon": "spell_nature_purge",
+      "source": "the-stonecore",
+      "type": "corborus-trash",
+      "aoe": true,
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 43537,
+              "kind": "npc",
+              "children": "Stonecore Earthshaper"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1330577,
+      "name": "Quake",
+      "icon": "spell_shaman_earthquake",
+      "source": "the-stonecore",
+      "type": "corborus-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 43537,
+              "kind": "npc",
+              "children": "Stonecore Earthshaper"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1330820,
+      "name": "Violent Eruption",
+      "icon": "spell_nature_earthquake",
+      "source": "the-stonecore",
+      "type": "slabhide-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278100,
+              "kind": "npc",
+              "children": "Crystalized Earth"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1331322,
+      "name": "Bladestorm",
+      "icon": "ability_paladin_enlightenedjudgements",
+      "source": "iron-docks",
+      "type": "trash-multiple-locations",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 83025,
+              "kind": "npc",
+              "children": "Grom'kar Battlemaster"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1331886,
+      "name": "Rot Eruption",
+      "icon": "ability_creature_disease_02",
+      "source": "the-underrot",
+      "type": "unbound-abomination",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 137458,
+              "kind": "npc",
+              "children": "Rotting Spore"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1331889,
+      "name": "Wave of Decay",
+      "icon": "ability_creature_poison_02",
+      "source": "the-underrot",
+      "type": "unbound-abomination",
+      "aoe": true
+    },
+    {
+      "id": 1332576,
+      "name": "Warcry",
+      "icon": "ability_warrior_battleshout",
+      "source": "the-underrot",
+      "type": "elder-leaxa-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 131436,
+              "kind": "npc",
+              "children": "Chosen Blood Matron"
+            }
+          }
+        ]
+      ]
     },
     {
       "id": 1333111,
