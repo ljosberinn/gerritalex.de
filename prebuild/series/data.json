@@ -2935,6 +2935,27 @@
     "state": "abandoned"
   },
   {
+    "title": "The Wanted Man",
+    "id": 290825,
+    "state": "upcoming",
+    "episodesSeen": 0,
+    "metadata": {
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "seasons": 1,
+      "tagline": "If he doesn't escape, he'll lose everything.",
+      "release": {
+        "day": 6,
+        "month": 1,
+        "year": 2027
+      },
+      "episodes": 8
+    },
+    "favorite": false
+  },
+  {
     "title": "The War of the Worlds",
     "id": 86374,
     "metadata": {
