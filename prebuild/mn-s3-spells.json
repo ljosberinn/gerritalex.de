@@ -73,7 +73,11 @@
     "thraegars-stand": {
       "name": "Thraegar's Stand",
       "icon": "8500165",
-      "encounters": []
+      "encounters": [
+        "Deepskar Foremen",
+        "Monokk",
+        "Stenvarg"
+      ]
     },
     "uldaman-legacy-of-tyr": {
       "name": "Uldaman: Legacy of Tyr",
@@ -364,7 +368,7 @@
       "name": "Wicked Embrace",
       "icon": "ability_warlock_eradication",
       "source": "the-underrot",
-      "type": "unbound-abomination-trash",
+      "type": "trash-multiple-locations",
       "dispelType": "magic",
       "notes": [
         [
@@ -978,6 +982,14 @@
       "source": "magisters-terrace",
       "type": "arcanotron-custos",
       "aoe": true
+    },
+    {
+      "id": 1214714,
+      "name": "Void Torrent",
+      "icon": "inv_cosmicvoid_beam",
+      "source": "magisters-terrace",
+      "type": "degentrius",
+      "dispelType": "magic"
     },
     {
       "id": 1215157,
@@ -1721,6 +1733,27 @@
       "avoidable": true
     },
     {
+      "id": 1259731,
+      "name": "Cries of the Fallen",
+      "icon": "spell_shadow_soulleech_3",
+      "source": "maisara-caverns",
+      "type": "vordaza-trash",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 253647,
+              "kind": "npc",
+              "children": "Lost Soul"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1259777,
       "name": "Umbral Vortex",
       "icon": "ability_rogue_envelopingshadows",
@@ -2014,6 +2047,36 @@
       ]
     },
     {
+      "id": 1271623,
+      "name": "Frost Nova",
+      "icon": "spell_frost_frostnova",
+      "source": "maisara-caverns",
+      "type": "vordaza-trash",
+      "aoe": true,
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 249024,
+              "kind": "npc",
+              "children": "Hollow Soulrender"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1279517,
+      "name": "Soul Expulsion",
+      "icon": "spell_animamaw_missile",
+      "source": "maisara-caverns",
+      "type": "raktul-vessel-of-souls",
+      "aoe": true
+    },
+    {
       "id": 1279995,
       "name": "Blink",
       "icon": "spell_arcane_blink",
@@ -2123,11 +2186,842 @@
       ]
     },
     {
+      "id": 1301038,
+      "name": "Watcher's Glare",
+      "icon": "spell_animabastion_beam",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true
+    },
+    {
+      "id": 1302817,
+      "name": "Crystalline Eruption",
+      "icon": "inv__glowing-azerite-spire",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266112,
+              "kind": "npc",
+              "children": "Azeroth's Fury"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1303070,
+      "name": "Fury of the Worldsoul",
+      "icon": "spell_azerite_essence06",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266112,
+              "kind": "npc",
+              "children": "Azeroth's Fury"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1303282,
+      "name": "Stalking Rampage",
+      "icon": "ability_fixated_state_red",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266117,
+              "kind": "npc",
+              "children": "Raging Flayer"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1305197,
+      "name": "Azerite Burn",
+      "icon": "spell_azerite_essence01",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true,
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266105,
+              "kind": "npc",
+              "children": "Living Azerite"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1305364,
+      "name": "Feasting Darkness",
+      "icon": "inv_enchant_essencecosmicgreater",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266212,
+              "kind": "npc",
+              "children": "Devouring Riftcaller"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1306631,
+      "name": "Abyssal Domain",
+      "icon": "ability_warlock_voidzone",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1306935,
+      "name": "Abyssal Crush",
+      "icon": "inv_12_dh_void_ability_impendingapocalypse",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1307468,
+      "name": "Abyssal Crush",
+      "icon": "inv_12_dh_void_ability_impendingapocalypse",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1307546,
+      "name": "Unchecked Anger",
+      "icon": "inv12_ability_priest_madness_wisp",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1307586,
+      "name": "Umbral Formation",
+      "icon": "inv_wand_1h_outdoorvoidelf_c_01",
+      "source": "the-worldcore",
+      "type": "53543",
+      "aoe": true
+    },
+    {
+      "id": 1308081,
+      "name": "Void Eruption",
+      "icon": "inv_cosmicvoid_groundstate",
+      "source": "the-worldcore",
+      "type": "53543",
+      "aoe": true
+    },
+    {
+      "id": 1308353,
+      "name": "Cosmic Collision",
+      "icon": "inv_cosmicvoid_orb",
+      "source": "the-worldcore",
+      "type": "53543",
+      "aoe": true
+    },
+    {
+      "id": 1308564,
+      "name": "Heat Vent",
+      "icon": "achievement_cooking_masterofthegrill",
+      "source": "the-worldcore",
+      "type": "53543",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 280881,
+              "kind": "npc",
+              "children": "Titanstrike Cannon"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 268255,
+              "kind": "npc",
+              "children": "Titanstrike Cannon"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1308609,
+      "name": "Crystalline Tremor",
+      "icon": "ability_earthen_azeritesurge",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true
+    },
+    {
+      "id": 1308621,
+      "name": "Realmbreaker Round",
+      "icon": "spell_shaman_earthquake",
+      "source": "the-worldcore",
+      "type": "53543",
+      "aoe": true
+    },
+    {
+      "id": 1309207,
+      "name": "Radiant Blast",
+      "icon": "inv_azeriteempoweredstate",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271787,
+              "kind": "npc",
+              "children": "Unbound Azerite"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1309589,
+      "name": "Abyssal Assault",
+      "icon": "inv_12_voiddh_ability_sigilofspite",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1309615,
+      "name": "Unchecked Rage",
+      "icon": "inv12_ability_priest_madness_scream",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1309747,
+      "name": "Abyssal Assault",
+      "icon": "inv_12_voiddh_ability_sigilofspite",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1309770,
+      "name": "Abyssal Assault",
+      "icon": "inv_12_voiddh_ability_sigilofspite",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1309805,
+      "name": "Abyssal Assault",
+      "icon": "inv_12_voiddh_ability_sigilofspite",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1310229,
+      "name": "Crystalline Collision",
+      "icon": "spell_azerite_essence06",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true
+    },
+    {
+      "id": 1310265,
+      "name": "Earthfracture Stomp",
+      "icon": "spell_nature_earthquake",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true
+    },
+    {
+      "id": 1310880,
+      "name": "Phantasmal Wrath",
+      "icon": "spell_shadow_blackplague",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1310964,
+      "name": "Rupturing Spikes",
+      "icon": "ability_earthen_pillar",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true
+    },
+    {
+      "id": 1311565,
+      "name": "Shattering Descent",
+      "icon": "inv_azerite-fireball",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true
+    },
+    {
+      "id": 1315707,
+      "name": "Oblivion's End",
+      "icon": "inv_112_ability_demonhunter_metamorphasisvoid",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1315744,
+      "name": "Crystalline Rebound",
+      "icon": "spell_azerite_essence02",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true
+    },
+    {
+      "id": 1315768,
+      "name": "Purification Surge",
+      "icon": "8243147",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266342,
+              "kind": "npc",
+              "children": "Mantle Maiden"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1315869,
+      "name": "Psychic Sear",
+      "icon": "spell_shadow_mindflay",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 275580,
+              "kind": "npc",
+              "children": "Gemellus Minoris"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271727,
+              "kind": "npc",
+              "children": "小型吉美尔鲁斯"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276021,
+              "kind": "npc",
+              "children": "Gemellus Unbound"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1315884,
+      "name": "Pulsing Core",
+      "icon": "spell_azerite_essence_18",
+      "source": "the-worldcore",
+      "type": "53540",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271787,
+              "kind": "npc",
+              "children": "Unbound Azerite"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1315895,
+      "name": "Astral Cinders",
+      "icon": "ability_warlock_burningembersblue",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true,
+      "dispelType": "magic"
+    },
+    {
+      "id": 1316394,
+      "name": "Extinguish Life",
+      "icon": "8243150",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267150,
+              "kind": "npc",
+              "children": "Maiden of Protection"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1316501,
+      "name": "Containment Protocol",
+      "icon": "spell_holy_prayerofhealing",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267157,
+              "kind": "npc",
+              "children": "Maiden of Restraint"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1317291,
+      "name": "Eradication Zone",
+      "icon": "spell_shaman_staticshock",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267157,
+              "kind": "npc",
+              "children": "Maiden of Restraint"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1317301,
+      "name": "Diseased Claws",
+      "icon": "spell_shadow_deathcoil",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen-trash",
+      "dispelType": "disease",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 265554,
+              "kind": "npc",
+              "children": "Irritable Scavenger"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1317509,
+      "name": "Petrifying Curse",
+      "icon": "inv_qirajidol_death",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen-trash",
+      "dispelType": "curse",
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 265556,
+              "kind": "npc",
+              "children": "Sundercrag Mystic"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1317557,
+      "name": "Ardent Leap",
+      "icon": "ability_warrior_charge",
+      "source": "the-worldcore",
+      "type": "53544",
+      "dispelType": "bleed",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274665,
+              "kind": "npc",
+              "children": "Fervid Warrior"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1317944,
+      "name": "Oblivion's Grasp",
+      "icon": "ability_priest_voidentropy",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1318040,
+      "name": "Phantasmal Burst",
+      "icon": "inv_cosmicvoid_buff",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true
+    },
+    {
+      "id": 1318112,
+      "name": "Black Hole",
+      "icon": "8444444",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true
+    },
+    {
+      "id": 1318162,
+      "name": "Gravity Pulse",
+      "icon": "inv_12_dh_void_ability_impendingapocalypse",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271726,
+              "kind": "npc",
+              "children": "吉美尔鲁斯"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1318265,
+      "name": "Whispers of Fate",
+      "icon": "inv_cosmicvoid_debuff",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271479,
+              "kind": "npc",
+              "children": "神谕者"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1318289,
+      "name": "Dreadbellow",
+      "icon": "spell_shadow_ragingscream",
+      "source": "the-worldcore",
+      "type": "53543",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 275536,
+              "kind": "npc",
+              "children": "Unyielding Sentinel"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266210,
+              "kind": "npc",
+              "children": "Unyielding Sentinel"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1318409,
+      "name": "Cosmic Rip",
+      "icon": "inv_1205_voidforge_sovereignvoidcores_cosmicvoid",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271726,
+              "kind": "npc",
+              "children": "吉美尔鲁斯"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276021,
+              "kind": "npc",
+              "children": "Gemellus Unbound"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1318509,
+      "name": "Proliferate",
+      "icon": "inv_12_dh_void_ability_wastenot",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true
+    },
+    {
+      "id": 1319071,
+      "name": "Matrix Detonation",
+      "icon": "inv_12_dualityphoenix_lightvoid_explosion",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true
+    },
+    {
+      "id": 1319248,
+      "name": "Hammer of Conviction",
+      "icon": "inv_mace_1h_titanforgemaster_d_01",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true
+    },
+    {
+      "id": 1319374,
+      "name": "Mindshatter Assault",
+      "icon": "inv_cosmicvoid_nova",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271479,
+              "kind": "npc",
+              "children": "神谕者"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1319534,
+      "name": "Echoes of Atonement",
+      "icon": "spell_paladin_lightofdawn",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274613,
+              "kind": "npc",
+              "children": "High Exarch Turalyon"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274611,
+              "kind": "npc",
+              "children": "大主教图拉扬"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267793,
+              "kind": "npc",
+              "children": "High Exarch Turalyon"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1319554,
+      "name": "Astral Cinders",
+      "icon": "ability_warlock_burningembersblue",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true,
+      "dispelType": "magic",
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 275580,
+              "kind": "npc",
+              "children": "Gemellus Minoris"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271727,
+              "kind": "npc",
+              "children": "小型吉美尔鲁斯"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1319677,
+      "name": "Stone Storm",
+      "icon": "ability_earthen_pillar",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1319769,
+      "name": "Astral Cinders",
+      "icon": "ability_warlock_burningembersblue",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true,
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276021,
+              "kind": "npc",
+              "children": "Gemellus Unbound"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1320220,
+      "name": "Shiny Shakedown",
+      "icon": "spell_nature_earthquake",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen",
+      "aoe": true
+    },
+    {
       "id": 1320229,
       "name": "Severing Smash",
       "icon": "ability_argus_soulburst",
       "source": "sanguine-depths",
       "type": "kryxis-the-voracious",
+      "aoe": true
+    },
+    {
+      "id": 1320328,
+      "name": "Gravity Pulse",
+      "icon": "inv_12_dh_void_ability_impendingapocalypse",
+      "source": "the-worldcore",
+      "type": "53545",
       "aoe": true
     },
     {
@@ -2145,6 +3039,14 @@
       "icon": "ability_evoker_seismicslam",
       "source": "sanguine-depths",
       "type": "kryxis-the-voracious",
+      "aoe": true
+    },
+    {
+      "id": 1320575,
+      "name": "Oblivion's Grasp",
+      "icon": "ability_priest_voidentropy",
+      "source": "the-worldcore",
+      "type": "53541",
       "aoe": true
     },
     {
@@ -2177,6 +3079,162 @@
       "aoe": true
     },
     {
+      "id": 1321042,
+      "name": "Core Discharge",
+      "icon": "8243152",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276590,
+              "kind": "npc",
+              "children": "世界之核主机"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1321092,
+      "name": "Spirit Convergence",
+      "icon": "ability_priest_holywordlife",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 273994,
+              "kind": "npc",
+              "children": "阿拉托尔"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274612,
+              "kind": "npc",
+              "children": "阿拉托尔"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274614,
+              "kind": "npc",
+              "children": "阿拉托尔"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267791,
+              "kind": "npc",
+              "children": "Arator"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1321121,
+      "name": "Targeting Signature",
+      "icon": "sha_ability_rogue_bloodyeye",
+      "source": "the-worldcore",
+      "type": "53542",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276499,
+              "kind": "npc",
+              "children": "Holographic Watcher"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1321220,
+      "name": "Hymn of the Forgotten",
+      "icon": "spell_holy_pureofheart",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274612,
+              "kind": "npc",
+              "children": "阿拉托尔"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274614,
+              "kind": "npc",
+              "children": "阿拉托尔"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 273994,
+              "kind": "npc",
+              "children": "阿拉托尔"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267791,
+              "kind": "npc",
+              "children": "Arator"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1321415,
+      "name": "Crushing Leap",
+      "icon": "8469910",
+      "source": "thraegars-stand",
+      "type": "stenvarg",
+      "aoe": true
+    },
+    {
+      "id": 1321509,
+      "name": "Massacre",
+      "icon": "8469909",
+      "source": "thraegars-stand",
+      "type": "stenvarg",
+      "aoe": true
+    },
+    {
+      "id": 1321641,
+      "name": "Abyssal Crush",
+      "icon": "inv_12_dh_void_ability_impendingapocalypse",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
       "id": 1321878,
       "name": "Massive Cleave",
       "icon": "inv_polearm_2h_cleaver_c_01",
@@ -2200,6 +3258,30 @@
       "type": "fleshrender-nokgar",
       "aoe": true,
       "dispelType": "bleed"
+    },
+    {
+      "id": 1321915,
+      "name": "Forging Strike",
+      "icon": "8516132",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
+      "id": 1321916,
+      "name": "Forging Strike",
+      "icon": "8516132",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
+      "id": 1321920,
+      "name": "Bola Snap",
+      "icon": "8469908",
+      "source": "thraegars-stand",
+      "type": "stenvarg",
+      "aoe": true
     },
     {
       "id": 1321963,
@@ -2325,6 +3407,27 @@
       ]
     },
     {
+      "id": 1322176,
+      "name": "Dark Discharge",
+      "icon": "8444442",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271479,
+              "kind": "npc",
+              "children": "神谕者"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1322185,
       "name": "Wave of Suppression",
       "icon": "ability_warlock_baneofhavoc",
@@ -2428,6 +3531,14 @@
       "avoidable": true
     },
     {
+      "id": 1322580,
+      "name": "Titanic Radiation",
+      "icon": "8469908",
+      "source": "thraegars-stand",
+      "type": "stenvarg",
+      "aoe": true
+    },
+    {
       "id": 1322595,
       "name": "Volatile Vellum",
       "icon": "inv_offhand_1h_deathwingraid_d_01",
@@ -2506,6 +3617,59 @@
               "id": 86809,
               "kind": "npc",
               "children": "Grom'kar Incinerator"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1322779,
+      "name": "Future Materialized",
+      "icon": "inv_1205_voidforge_sovereignvoidcores_cosmicvoid",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274613,
+              "kind": "npc",
+              "children": "High Exarch Turalyon"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274611,
+              "kind": "npc",
+              "children": "大主教图拉扬"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267793,
+              "kind": "npc",
+              "children": "High Exarch Turalyon"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267791,
+              "kind": "npc",
+              "children": "Arator"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 273994,
+              "kind": "npc",
+              "children": "阿拉托尔"
             }
           }
         ]
@@ -2643,6 +3807,15 @@
       ]
     },
     {
+      "id": 1322963,
+      "name": "Astral Cinders",
+      "icon": "ability_warlock_burningembersblue",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true,
+      "dispelType": "magic"
+    },
+    {
       "id": 1322967,
       "name": "Bludgeoning Bashes",
       "icon": "inv_mace_1h_pvppandarias1_d_01",
@@ -2672,6 +3845,27 @@
       "aoe": true
     },
     {
+      "id": 1323334,
+      "name": "Corruption Overload",
+      "icon": "inv_1205_voidforge_fluctuatingvoidcorefragments_midnight",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 275377,
+              "kind": "npc",
+              "children": "Worldcore Warder"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1323344,
       "name": "Searing Shards",
       "icon": "spell_fire_ragnaros_lavabolt",
@@ -2679,6 +3873,30 @@
       "type": "high-priestess-azil",
       "aoe": true,
       "avoidable": true
+    },
+    {
+      "id": 1323347,
+      "name": "Rupture Spires",
+      "icon": "inv_glowing-azerite-spire",
+      "source": "thraegars-stand",
+      "type": "monokk",
+      "aoe": true
+    },
+    {
+      "id": 1323408,
+      "name": "Titanic Matrices",
+      "icon": "creatureportrait_ul_chandelier",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true
+    },
+    {
+      "id": 1323477,
+      "name": "Eclipsed Verdict",
+      "icon": "8516255",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
     },
     {
       "id": 1323549,
@@ -2696,6 +3914,14 @@
       "source": "the-stonecore",
       "type": "high-priestess-azil",
       "dispelType": "curse"
+    },
+    {
+      "id": 1323669,
+      "name": "Charged Quake",
+      "icon": "8469902",
+      "source": "thraegars-stand",
+      "type": "monokk",
+      "aoe": true
     },
     {
       "id": 1323693,
@@ -2719,6 +3945,14 @@
       ]
     },
     {
+      "id": 1323698,
+      "name": "Corrupted Mass",
+      "icon": "8444445",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
       "id": 1323704,
       "name": "Flames of Ascension",
       "icon": "inv_shadowflame_missile",
@@ -2727,11 +3961,48 @@
       "aoe": true
     },
     {
+      "id": 1323768,
+      "name": "Titanic Matrices",
+      "icon": "trade_engineering",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true
+    },
+    {
+      "id": 1323820,
+      "name": "Calamity Foretold",
+      "icon": "inv12_apextalent_priest_voidapparitions",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271479,
+              "kind": "npc",
+              "children": "神谕者"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1323947,
       "name": "Quaking Earth",
       "icon": "ability_earthenfury_giftofearth",
       "source": "the-stonecore",
       "type": "ozruk",
+      "aoe": true
+    },
+    {
+      "id": 1323976,
+      "name": "Omega Beam",
+      "icon": "inv_cosmicvoid_beam",
+      "source": "the-worldcore",
+      "type": "53543",
       "aoe": true
     },
     {
@@ -2754,6 +4025,14 @@
           }
         ]
       ]
+    },
+    {
+      "id": 1324295,
+      "name": "Abyssal Crush",
+      "icon": "inv_12_dh_void_ability_impendingapocalypse",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
     },
     {
       "id": 1324574,
@@ -2799,6 +4078,35 @@
       "avoidable": true
     },
     {
+      "id": 1324630,
+      "name": "Abyssal Crush",
+      "icon": "inv_12_dh_void_ability_impendingapocalypse",
+      "source": "the-worldcore",
+      "type": "53541",
+      "aoe": true
+    },
+    {
+      "id": 1324699,
+      "name": "Iron Siege Bomb",
+      "icon": "inv_misc_bomb_02",
+      "source": "iron-docks",
+      "type": "skulloc-son-of-gruul",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 277861,
+              "kind": "npc",
+              "children": "Siege Cannon"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1324702,
       "name": "Iron Siege Bomb",
       "icon": "8243098",
@@ -2821,6 +4129,15 @@
       "icon": "ability_heroicleap",
       "source": "iron-docks",
       "type": "skulloc-son-of-gruul",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1324767,
+      "name": "Excavating Tremor",
+      "icon": "ability_evoker_seismicslam",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen",
       "aoe": true,
       "avoidable": true
     },
@@ -2857,6 +4174,57 @@
       "source": "the-stonecore",
       "type": "slabhide",
       "dispelType": "bleed"
+    },
+    {
+      "id": 1325258,
+      "name": "Dark Lightning",
+      "icon": "8243143",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
+      "id": 1325367,
+      "name": "Volatile Jump",
+      "icon": "inv_azeritefireball",
+      "source": "thraegars-stand",
+      "type": "monokk-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266927,
+              "kind": "npc",
+              "children": "Glittering Chitterer"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1325421,
+      "name": "Scorching Azerite",
+      "icon": "8469899",
+      "source": "thraegars-stand",
+      "type": "monokk-trash",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266916,
+              "kind": "npc",
+              "children": "Scorching Elemental"
+            }
+          }
+        ]
+      ]
     },
     {
       "id": 1325424,
@@ -2899,6 +4267,22 @@
           }
         ]
       ]
+    },
+    {
+      "id": 1325520,
+      "name": "Runaway Meltdown",
+      "icon": "8243150",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
+      "id": 1325522,
+      "name": "Protocol: Forge Order",
+      "icon": "inv_trinket_80_titan01b",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true
     },
     {
       "id": 1325565,
@@ -2965,6 +4349,27 @@
       ]
     },
     {
+      "id": 1325615,
+      "name": "Gate Cracker",
+      "icon": "8469905",
+      "source": "thraegars-stand",
+      "type": "stenvarg-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267033,
+              "kind": "npc",
+              "children": "Siege Goliath"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1325630,
       "name": "Scorching Heat",
       "icon": "inv_shadowflame_nova",
@@ -3022,6 +4427,45 @@
         ]
       ],
       "avoidable": true
+    },
+    {
+      "id": 1325658,
+      "name": "Silent Oblivion",
+      "icon": "ability_priest_silence",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true,
+      "dispelType": "magic",
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278186,
+              "kind": "npc",
+              "children": "Mercurial Gemellus"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1325963,
+      "name": "Candescent Stardust",
+      "icon": "inv_1205_voidforge_fluctuatingvoidcorefragments_cosmicvoid",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true
+    },
+    {
+      "id": 1326001,
+      "name": "Cynosure Staff",
+      "icon": "inv_staff_81",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true
     },
     {
       "id": 1326028,
@@ -3125,6 +4569,28 @@
       ]
     },
     {
+      "id": 1326207,
+      "name": "Lobbin' Stones",
+      "icon": "ability_earthen_pillar",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 265557,
+              "kind": "npc",
+              "children": "Flingin' Mole"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
       "id": 1326269,
       "name": "Wings of Ruin",
       "icon": "ability_racial_wingbuffet",
@@ -3155,6 +4621,22 @@
       "avoidable": true
     },
     {
+      "id": 1326587,
+      "name": "Resonance of the Worldsoul",
+      "icon": "spell_animabastion_debuff",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
+      "id": 1326588,
+      "name": "Whispers of the Worldsoul",
+      "icon": "8444442",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
       "id": 1326776,
       "name": "Stalagmite Eruption",
       "icon": "ability_earthen_pillar",
@@ -3162,6 +4644,69 @@
       "type": "slabhide-trash",
       "aoe": true,
       "avoidable": true
+    },
+    {
+      "id": 1326794,
+      "name": "Targeting Signature",
+      "icon": "sha_ability_rogue_bloodyeye",
+      "source": "the-worldcore",
+      "type": "53542",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276499,
+              "kind": "npc",
+              "children": "Holographic Watcher"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1326795,
+      "name": "Targeting Signature",
+      "icon": "sha_ability_rogue_bloodyeye",
+      "source": "the-worldcore",
+      "type": "53542",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276499,
+              "kind": "npc",
+              "children": "Holographic Watcher"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1326797,
+      "name": "Targeting Signature",
+      "icon": "sha_ability_rogue_bloodyeye",
+      "source": "the-worldcore",
+      "type": "53542",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276499,
+              "kind": "npc",
+              "children": "Holographic Watcher"
+            }
+          }
+        ]
+      ]
     },
     {
       "id": 1326915,
@@ -3242,6 +4787,36 @@
       "type": "oshir",
       "aoe": true,
       "dispelType": "bleed"
+    },
+    {
+      "id": 1327328,
+      "name": "Void Convulsions",
+      "icon": "inv_cosmicvoid_groundstate",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
+      "id": 1327459,
+      "name": "Purging Crash",
+      "icon": "8469911",
+      "source": "thraegars-stand",
+      "type": "stenvarg-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267033,
+              "kind": "npc",
+              "children": "Siege Goliath"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
     },
     {
       "id": 1327591,
@@ -3465,6 +5040,27 @@
       ]
     },
     {
+      "id": 1327968,
+      "name": "Rotting Bite",
+      "icon": "ability_creature_poison_05",
+      "source": "the-underrot",
+      "type": "cragmaw-the-infested-trash",
+      "dispelType": "disease",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 133870,
+              "kind": "npc",
+              "children": "Diseased Lasher"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1328009,
       "name": "Cave In",
       "icon": "inv_stone_10",
@@ -3533,7 +5129,7 @@
       "name": "Sanguine Explosion",
       "icon": "ability_deathwing_bloodcorruption_earth",
       "source": "the-underrot",
-      "type": "trash-multiple-locations",
+      "type": "unbound-abomination-trash",
       "aoe": true,
       "notes": [
         [
@@ -3590,6 +5186,14 @@
           }
         ]
       ]
+    },
+    {
+      "id": 1328157,
+      "name": "Fracturing Wrecking Ball",
+      "icon": "6bf_rolling_fury",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen",
+      "aoe": true
     },
     {
       "id": 1328186,
@@ -3794,6 +5398,14 @@
       "avoidable": true
     },
     {
+      "id": 1329135,
+      "name": "Malevolent Upload",
+      "icon": "inv_112_raiddimensius_crushinggravity",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
       "id": 1329322,
       "name": "Grounding Brand",
       "icon": "8243146",
@@ -3825,6 +5437,14 @@
       "avoidable": true
     },
     {
+      "id": 1329402,
+      "name": "Replication Circuit",
+      "icon": "8469908",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
       "id": 1329762,
       "name": "Sanitizing Pulses",
       "icon": "ability_titankeeper_cleansingorb",
@@ -3842,6 +5462,14 @@
       "avoidable": true
     },
     {
+      "id": 1329903,
+      "name": "Totality",
+      "icon": "8268562",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
       "id": 1329932,
       "name": "Shattered Stalagmite",
       "icon": "inv_10_elementalcombinedfoozles_earth",
@@ -3849,6 +5477,14 @@
       "type": "slabhide",
       "aoe": true,
       "avoidable": true
+    },
+    {
+      "id": 1329961,
+      "name": "Proliferate",
+      "icon": "inv_12_dh_void_ability_wastenot",
+      "source": "the-worldcore",
+      "type": "53545",
+      "aoe": true
     },
     {
       "id": 1330254,
@@ -3891,7 +5527,7 @@
     },
     {
       "id": 1330577,
-      "name": "Quake",
+      "name": "Earthquake",
       "icon": "spell_shaman_earthquake",
       "source": "the-stonecore",
       "type": "corborus-trash",
@@ -3909,6 +5545,23 @@
           }
         ]
       ]
+    },
+    {
+      "id": 1330730,
+      "name": "Earthen Scrap",
+      "icon": "inv_10_elementalcombinedfoozles_earth",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1330744,
+      "name": "Annihilation Pulse",
+      "icon": "inv_cosmicvoid_wave",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true
     },
     {
       "id": 1330820,
@@ -3932,6 +5585,14 @@
       ]
     },
     {
+      "id": 1330873,
+      "name": "Darkened Cosmos",
+      "icon": "inv_cosmicvoid_missile",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
       "id": 1331322,
       "name": "Bladestorm",
       "icon": "ability_paladin_enlightenedjudgements",
@@ -3952,6 +5613,56 @@
         ]
       ],
       "avoidable": true
+    },
+    {
+      "id": 1331537,
+      "name": "Cosmic Release",
+      "icon": "8444443",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 271479,
+              "kind": "npc",
+              "children": "神谕者"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1331543,
+      "name": "Reverberating Slams",
+      "icon": "inv_11_arenaboss_conductionslam",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 275377,
+              "kind": "npc",
+              "children": "Worldcore Warder"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1331633,
+      "name": "Holographic Crash",
+      "icon": "inv_ingot_titansteel_blue",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true
     },
     {
       "id": 1331886,
@@ -4005,6 +5716,48 @@
       ]
     },
     {
+      "id": 1332778,
+      "name": "Pulverizing Fists",
+      "icon": "spell_nature_earthbindtotem",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 265552,
+              "kind": "npc",
+              "children": "Excavating Gorgebreaker"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1332829,
+      "name": "Shredding Claws",
+      "icon": "ability_druid_disembowel",
+      "source": "thraegars-stand",
+      "type": "trash-multiple-locations",
+      "dispelType": "bleed",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266978,
+              "kind": "npc",
+              "children": "撕裂剥岩兽"
+            }
+          }
+        ]
+      ]
+    },
+    {
       "id": 1333111,
       "name": "Eternity Orbs",
       "icon": "spell_sandbolt",
@@ -4012,6 +5765,263 @@
       "type": "chrono-lord-deios",
       "aoe": true,
       "avoidable": true
+    },
+    {
+      "id": 1334389,
+      "name": "Alignment Blade",
+      "icon": "inv_sword_1h_earthendungeon_c_01",
+      "source": "the-worldcore",
+      "type": "53542",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276523,
+              "kind": "npc",
+              "children": "Targeting Signature Decoy"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1334571,
+      "name": "Neutralization",
+      "icon": "ability_titankeeper_testofconfidence",
+      "source": "the-worldcore",
+      "type": "53546",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 275377,
+              "kind": "npc",
+              "children": "Worldcore Warder"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1334993,
+      "name": "Target Designation",
+      "icon": "ability_hisek_aim",
+      "source": "thraegars-stand",
+      "type": "stenvarg-trash",
+      "dispelType": "magic",
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267015,
+              "kind": "npc",
+              "children": "Suppressor Orb"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1335079,
+      "name": "Azerite Fissure",
+      "icon": "8469897",
+      "source": "thraegars-stand",
+      "type": "monokk-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266924,
+              "kind": "npc",
+              "children": "Worldcore Fury"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1335081,
+      "name": "Colossal Titanshell",
+      "icon": "ships_ability_armorpiercingammo",
+      "source": "the-worldcore",
+      "type": "53543",
+      "aoe": true
+    },
+    {
+      "id": 1335085,
+      "name": "Commander's Might",
+      "icon": "inv_ability_holyfire_nova",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274613,
+              "kind": "npc",
+              "children": "High Exarch Turalyon"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 274611,
+              "kind": "npc",
+              "children": "大主教图拉扬"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 267793,
+              "kind": "npc",
+              "children": "High Exarch Turalyon"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1335092,
+      "name": "Rupturing Slam",
+      "icon": "ability_earthen_azeritesurge",
+      "source": "thraegars-stand",
+      "type": "monokk-trash",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 266924,
+              "kind": "npc",
+              "children": "Worldcore Fury"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1335098,
+      "name": "Unsupervised Tantrum",
+      "icon": "spell_nature_earthquake",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1335106,
+      "name": "Stone Quake",
+      "icon": "ability_earthen_pillar",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1335119,
+      "name": "Umbral Collapse",
+      "icon": "spell_holy_circleofrenewal_shadow",
+      "source": "the-worldcore",
+      "type": "53544",
+      "dispelType": "magic"
+    },
+    {
+      "id": 1335124,
+      "name": "Umbral Expulsion",
+      "icon": "spell_fire_twilightflamestrike",
+      "source": "the-worldcore",
+      "type": "53544",
+      "aoe": true
+    },
+    {
+      "id": 1335386,
+      "name": "Tempered Spark",
+      "icon": "inv_10_enchanting_crystal_color3",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
+      "id": 1335387,
+      "name": "Tempered Spark",
+      "icon": "inv_10_enchanting_crystal_color3",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
+      "id": 1335388,
+      "name": "Eclipsed Spark",
+      "icon": "inv_1205_voidforge_fluctuatingvoidcores_cosmicvoid",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
+      "id": 1335389,
+      "name": "Eclipsed Spark",
+      "icon": "inv_1205_voidforge_fluctuatingvoidcores_cosmicvoid",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
+    },
+    {
+      "id": 1335909,
+      "name": "Boulder Fling",
+      "icon": "inv_stone_09",
+      "source": "thraegars-stand",
+      "type": "deepskar-foremen-trash",
+      "aoe": true,
+      "dispelType": "bleed",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 265557,
+              "kind": "npc",
+              "children": "Flingin' Mole"
+            }
+          }
+        ]
+      ],
+      "avoidable": true
+    },
+    {
+      "id": 1335986,
+      "name": "Charged Echo",
+      "icon": "spell_azerite_essence04",
+      "source": "thraegars-stand",
+      "type": "monokk",
+      "aoe": true,
+      "avoidable": true
+    },
+    {
+      "id": 1336067,
+      "name": "Mainframe Component",
+      "icon": "inv_trinket_80_titan02b",
+      "source": "the-worldcore",
+      "type": "53546",
+      "aoe": true
     }
   ]
 }
