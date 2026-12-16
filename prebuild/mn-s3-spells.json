@@ -2190,7 +2190,7 @@
       "name": "Watcher's Glare",
       "icon": "spell_animabastion_beam",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true
     },
     {
@@ -2198,7 +2198,7 @@
       "name": "Crystalline Eruption",
       "icon": "inv__glowing-azerite-spire",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true,
       "notes": [
         [
@@ -2219,7 +2219,7 @@
       "name": "Fury of the Worldsoul",
       "icon": "spell_azerite_essence06",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true,
       "notes": [
         [
@@ -2240,7 +2240,7 @@
       "name": "Stalking Rampage",
       "icon": "ability_fixated_state_red",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true,
       "notes": [
         [
@@ -2261,7 +2261,7 @@
       "name": "Azerite Burn",
       "icon": "spell_azerite_essence01",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true,
       "dispelType": "magic",
       "notes": [
@@ -2283,7 +2283,7 @@
       "name": "Feasting Darkness",
       "icon": "inv_enchant_essencecosmicgreater",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -2304,7 +2304,7 @@
       "name": "Abyssal Domain",
       "icon": "ability_warlock_voidzone",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2312,7 +2312,7 @@
       "name": "Abyssal Crush",
       "icon": "inv_12_dh_void_ability_impendingapocalypse",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2320,7 +2320,7 @@
       "name": "Abyssal Crush",
       "icon": "inv_12_dh_void_ability_impendingapocalypse",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2328,7 +2328,7 @@
       "name": "Unchecked Anger",
       "icon": "inv12_ability_priest_madness_wisp",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2336,7 +2336,7 @@
       "name": "Umbral Formation",
       "icon": "inv_wand_1h_outdoorvoidelf_c_01",
       "source": "the-worldcore",
-      "type": "53543",
+      "type": "vixilath",
       "aoe": true
     },
     {
@@ -2344,7 +2344,7 @@
       "name": "Void Eruption",
       "icon": "inv_cosmicvoid_groundstate",
       "source": "the-worldcore",
-      "type": "53543",
+      "type": "vixilath",
       "aoe": true
     },
     {
@@ -2352,7 +2352,7 @@
       "name": "Cosmic Collision",
       "icon": "inv_cosmicvoid_orb",
       "source": "the-worldcore",
-      "type": "53543",
+      "type": "vixilath",
       "aoe": true
     },
     {
@@ -2360,7 +2360,7 @@
       "name": "Heat Vent",
       "icon": "achievement_cooking_masterofthegrill",
       "source": "the-worldcore",
-      "type": "53543",
+      "type": "vixilath",
       "aoe": true,
       "notes": [
         [
@@ -2389,7 +2389,7 @@
       "name": "Crystalline Tremor",
       "icon": "ability_earthen_azeritesurge",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true
     },
     {
@@ -2397,7 +2397,7 @@
       "name": "Realmbreaker Round",
       "icon": "spell_shaman_earthquake",
       "source": "the-worldcore",
-      "type": "53543",
+      "type": "vixilath",
       "aoe": true
     },
     {
@@ -2405,7 +2405,7 @@
       "name": "Radiant Blast",
       "icon": "inv_azeriteempoweredstate",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true,
       "notes": [
         [
@@ -2426,7 +2426,7 @@
       "name": "Abyssal Assault",
       "icon": "inv_12_voiddh_ability_sigilofspite",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2434,7 +2434,7 @@
       "name": "Unchecked Rage",
       "icon": "inv12_ability_priest_madness_scream",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2442,7 +2442,7 @@
       "name": "Abyssal Assault",
       "icon": "inv_12_voiddh_ability_sigilofspite",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2450,7 +2450,7 @@
       "name": "Abyssal Assault",
       "icon": "inv_12_voiddh_ability_sigilofspite",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2458,7 +2458,7 @@
       "name": "Abyssal Assault",
       "icon": "inv_12_voiddh_ability_sigilofspite",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2466,7 +2466,7 @@
       "name": "Crystalline Collision",
       "icon": "spell_azerite_essence06",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true
     },
     {
@@ -2474,7 +2474,7 @@
       "name": "Earthfracture Stomp",
       "icon": "spell_nature_earthquake",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true
     },
     {
@@ -2482,7 +2482,7 @@
       "name": "Phantasmal Wrath",
       "icon": "spell_shadow_blackplague",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2490,7 +2490,7 @@
       "name": "Rupturing Spikes",
       "icon": "ability_earthen_pillar",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true
     },
     {
@@ -2498,7 +2498,7 @@
       "name": "Shattering Descent",
       "icon": "inv_azerite-fireball",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true
     },
     {
@@ -2506,7 +2506,7 @@
       "name": "Oblivion's End",
       "icon": "inv_112_ability_demonhunter_metamorphasisvoid",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2514,7 +2514,7 @@
       "name": "Crystalline Rebound",
       "icon": "spell_azerite_essence02",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true
     },
     {
@@ -2522,7 +2522,7 @@
       "name": "Purification Surge",
       "icon": "8243147",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true,
       "notes": [
         [
@@ -2543,7 +2543,7 @@
       "name": "Psychic Sear",
       "icon": "spell_shadow_mindflay",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true,
       "notes": [
         [
@@ -2580,7 +2580,7 @@
       "name": "Pulsing Core",
       "icon": "spell_azerite_essence_18",
       "source": "the-worldcore",
-      "type": "53540",
+      "type": "azhemoth",
       "aoe": true,
       "notes": [
         [
@@ -2601,7 +2601,7 @@
       "name": "Astral Cinders",
       "icon": "ability_warlock_burningembersblue",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true,
       "dispelType": "magic"
     },
@@ -2610,7 +2610,7 @@
       "name": "Extinguish Life",
       "icon": "8243150",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true,
       "notes": [
         [
@@ -2631,7 +2631,7 @@
       "name": "Containment Protocol",
       "icon": "spell_holy_prayerofhealing",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true,
       "notes": [
         [
@@ -2652,7 +2652,7 @@
       "name": "Eradication Zone",
       "icon": "spell_shaman_staticshock",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true,
       "notes": [
         [
@@ -2716,7 +2716,7 @@
       "name": "Ardent Leap",
       "icon": "ability_warrior_charge",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "dispelType": "bleed",
       "notes": [
         [
@@ -2737,7 +2737,7 @@
       "name": "Oblivion's Grasp",
       "icon": "ability_priest_voidentropy",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -2745,7 +2745,7 @@
       "name": "Phantasmal Burst",
       "icon": "inv_cosmicvoid_buff",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true
     },
     {
@@ -2753,7 +2753,7 @@
       "name": "Black Hole",
       "icon": "8444444",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true
     },
     {
@@ -2761,7 +2761,7 @@
       "name": "Gravity Pulse",
       "icon": "inv_12_dh_void_ability_impendingapocalypse",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true,
       "notes": [
         [
@@ -2782,7 +2782,7 @@
       "name": "Whispers of Fate",
       "icon": "inv_cosmicvoid_debuff",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -2803,7 +2803,7 @@
       "name": "Dreadbellow",
       "icon": "spell_shadow_ragingscream",
       "source": "the-worldcore",
-      "type": "53543",
+      "type": "vixilath",
       "aoe": true,
       "notes": [
         [
@@ -2832,7 +2832,7 @@
       "name": "Cosmic Rip",
       "icon": "inv_1205_voidforge_sovereignvoidcores_cosmicvoid",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true,
       "notes": [
         [
@@ -2861,7 +2861,7 @@
       "name": "Proliferate",
       "icon": "inv_12_dh_void_ability_wastenot",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true
     },
     {
@@ -2869,7 +2869,7 @@
       "name": "Matrix Detonation",
       "icon": "inv_12_dualityphoenix_lightvoid_explosion",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true
     },
     {
@@ -2877,7 +2877,7 @@
       "name": "Hammer of Conviction",
       "icon": "inv_mace_1h_titanforgemaster_d_01",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true
     },
     {
@@ -2885,7 +2885,7 @@
       "name": "Mindshatter Assault",
       "icon": "inv_cosmicvoid_nova",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -2906,7 +2906,7 @@
       "name": "Echoes of Atonement",
       "icon": "spell_paladin_lightofdawn",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -2943,7 +2943,7 @@
       "name": "Astral Cinders",
       "icon": "ability_warlock_burningembersblue",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true,
       "dispelType": "magic",
       "interruptible": true,
@@ -2983,7 +2983,7 @@
       "name": "Astral Cinders",
       "icon": "ability_warlock_burningembersblue",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true,
       "dispelType": "magic",
       "notes": [
@@ -3021,7 +3021,7 @@
       "name": "Gravity Pulse",
       "icon": "inv_12_dh_void_ability_impendingapocalypse",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true
     },
     {
@@ -3046,7 +3046,7 @@
       "name": "Oblivion's Grasp",
       "icon": "ability_priest_voidentropy",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -3083,7 +3083,7 @@
       "name": "Core Discharge",
       "icon": "8243152",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true,
       "notes": [
         [
@@ -3104,7 +3104,7 @@
       "name": "Spirit Convergence",
       "icon": "ability_priest_holywordlife",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -3149,7 +3149,7 @@
       "name": "Targeting Signature",
       "icon": "sha_ability_rogue_bloodyeye",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "dispelType": "magic",
       "notes": [
         [
@@ -3170,7 +3170,7 @@
       "name": "Hymn of the Forgotten",
       "icon": "spell_holy_pureofheart",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -3231,7 +3231,7 @@
       "name": "Abyssal Crush",
       "icon": "inv_12_dh_void_ability_impendingapocalypse",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -3264,7 +3264,7 @@
       "name": "Forging Strike",
       "icon": "8516132",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -3272,7 +3272,7 @@
       "name": "Forging Strike",
       "icon": "8516132",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -3411,7 +3411,7 @@
       "name": "Dark Discharge",
       "icon": "8444442",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -3627,7 +3627,7 @@
       "name": "Future Materialized",
       "icon": "inv_1205_voidforge_sovereignvoidcores_cosmicvoid",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -3811,7 +3811,7 @@
       "name": "Astral Cinders",
       "icon": "ability_warlock_burningembersblue",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true,
       "dispelType": "magic"
     },
@@ -3849,7 +3849,7 @@
       "name": "Corruption Overload",
       "icon": "inv_1205_voidforge_fluctuatingvoidcorefragments_midnight",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true,
       "notes": [
         [
@@ -3887,7 +3887,7 @@
       "name": "Titanic Matrices",
       "icon": "creatureportrait_ul_chandelier",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true
     },
     {
@@ -3895,7 +3895,7 @@
       "name": "Eclipsed Verdict",
       "icon": "8516255",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -3949,7 +3949,7 @@
       "name": "Corrupted Mass",
       "icon": "8444445",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -3965,7 +3965,7 @@
       "name": "Titanic Matrices",
       "icon": "trade_engineering",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true
     },
     {
@@ -3973,7 +3973,7 @@
       "name": "Calamity Foretold",
       "icon": "inv12_apextalent_priest_voidapparitions",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -4002,7 +4002,7 @@
       "name": "Omega Beam",
       "icon": "inv_cosmicvoid_beam",
       "source": "the-worldcore",
-      "type": "53543",
+      "type": "vixilath",
       "aoe": true
     },
     {
@@ -4031,7 +4031,7 @@
       "name": "Abyssal Crush",
       "icon": "inv_12_dh_void_ability_impendingapocalypse",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -4082,7 +4082,7 @@
       "name": "Abyssal Crush",
       "icon": "inv_12_dh_void_ability_impendingapocalypse",
       "source": "the-worldcore",
-      "type": "53541",
+      "type": "kethrezar-oblivions-grasp",
       "aoe": true
     },
     {
@@ -4180,7 +4180,7 @@
       "name": "Dark Lightning",
       "icon": "8243143",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -4273,7 +4273,7 @@
       "name": "Runaway Meltdown",
       "icon": "8243150",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -4281,7 +4281,7 @@
       "name": "Protocol: Forge Order",
       "icon": "inv_trinket_80_titan01b",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true
     },
     {
@@ -4433,7 +4433,7 @@
       "name": "Silent Oblivion",
       "icon": "ability_priest_silence",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true,
       "dispelType": "magic",
       "interruptible": true,
@@ -4456,7 +4456,7 @@
       "name": "Candescent Stardust",
       "icon": "inv_1205_voidforge_fluctuatingvoidcorefragments_cosmicvoid",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true
     },
     {
@@ -4464,7 +4464,7 @@
       "name": "Cynosure Staff",
       "icon": "inv_staff_81",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true
     },
     {
@@ -4625,7 +4625,7 @@
       "name": "Resonance of the Worldsoul",
       "icon": "spell_animabastion_debuff",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -4633,7 +4633,7 @@
       "name": "Whispers of the Worldsoul",
       "icon": "8444442",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -4650,7 +4650,7 @@
       "name": "Targeting Signature",
       "icon": "sha_ability_rogue_bloodyeye",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "dispelType": "magic",
       "notes": [
         [
@@ -4671,7 +4671,7 @@
       "name": "Targeting Signature",
       "icon": "sha_ability_rogue_bloodyeye",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "dispelType": "magic",
       "notes": [
         [
@@ -4692,7 +4692,7 @@
       "name": "Targeting Signature",
       "icon": "sha_ability_rogue_bloodyeye",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "dispelType": "magic",
       "notes": [
         [
@@ -4793,7 +4793,7 @@
       "name": "Void Convulsions",
       "icon": "inv_cosmicvoid_groundstate",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -5402,7 +5402,7 @@
       "name": "Malevolent Upload",
       "icon": "inv_112_raiddimensius_crushinggravity",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -5441,7 +5441,7 @@
       "name": "Replication Circuit",
       "icon": "8469908",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -5466,7 +5466,7 @@
       "name": "Totality",
       "icon": "8268562",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -5483,7 +5483,7 @@
       "name": "Proliferate",
       "icon": "inv_12_dh_void_ability_wastenot",
       "source": "the-worldcore",
-      "type": "53545",
+      "type": "gemellus-prime",
       "aoe": true
     },
     {
@@ -5560,7 +5560,7 @@
       "name": "Annihilation Pulse",
       "icon": "inv_cosmicvoid_wave",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true
     },
     {
@@ -5589,7 +5589,7 @@
       "name": "Darkened Cosmos",
       "icon": "inv_cosmicvoid_missile",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -5619,7 +5619,7 @@
       "name": "Cosmic Release",
       "icon": "8444443",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -5640,7 +5640,7 @@
       "name": "Reverberating Slams",
       "icon": "inv_11_arenaboss_conductionslam",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true,
       "notes": [
         [
@@ -5661,7 +5661,7 @@
       "name": "Holographic Crash",
       "icon": "inv_ingot_titansteel_blue",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true
     },
     {
@@ -5771,7 +5771,7 @@
       "name": "Alignment Blade",
       "icon": "inv_sword_1h_earthendungeon_c_01",
       "source": "the-worldcore",
-      "type": "53542",
+      "type": "forgewatcher-eccutus",
       "aoe": true,
       "notes": [
         [
@@ -5792,7 +5792,7 @@
       "name": "Neutralization",
       "icon": "ability_titankeeper_testofconfidence",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "dispelType": "magic",
       "notes": [
         [
@@ -5856,7 +5856,7 @@
       "name": "Colossal Titanshell",
       "icon": "ships_ability_armorpiercingammo",
       "source": "the-worldcore",
-      "type": "53543",
+      "type": "vixilath",
       "aoe": true
     },
     {
@@ -5864,7 +5864,7 @@
       "name": "Commander's Might",
       "icon": "inv_ability_holyfire_nova",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true,
       "notes": [
         [
@@ -5940,7 +5940,7 @@
       "name": "Umbral Collapse",
       "icon": "spell_holy_circleofrenewal_shadow",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "dispelType": "magic"
     },
     {
@@ -5948,7 +5948,7 @@
       "name": "Umbral Expulsion",
       "icon": "spell_fire_twilightflamestrike",
       "source": "the-worldcore",
-      "type": "53544",
+      "type": "the-oracle",
       "aoe": true
     },
     {
@@ -5956,7 +5956,7 @@
       "name": "Tempered Spark",
       "icon": "inv_10_enchanting_crystal_color3",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -5964,7 +5964,7 @@
       "name": "Tempered Spark",
       "icon": "inv_10_enchanting_crystal_color3",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -5972,7 +5972,7 @@
       "name": "Eclipsed Spark",
       "icon": "inv_1205_voidforge_fluctuatingvoidcores_cosmicvoid",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -5980,7 +5980,7 @@
       "name": "Eclipsed Spark",
       "icon": "inv_1205_voidforge_fluctuatingvoidcores_cosmicvoid",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     },
     {
@@ -6020,7 +6020,7 @@
       "name": "Mainframe Component",
       "icon": "inv_trinket_80_titan02b",
       "source": "the-worldcore",
-      "type": "53546",
+      "type": "echo-of-archaedas",
       "aoe": true
     }
   ]
