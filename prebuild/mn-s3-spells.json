@@ -989,7 +989,8 @@
       "icon": "inv_cosmicvoid_beam",
       "source": "magisters-terrace",
       "type": "degentrius",
-      "dispelType": "magic"
+      "dispelType": "magic",
+      "avoidable": true
     },
     {
       "id": 1215157,
@@ -1751,7 +1752,8 @@
             }
           }
         ]
-      ]
+      ],
+      "avoidable": true
     },
     {
       "id": 1259777,
@@ -2074,7 +2076,8 @@
       "icon": "spell_animamaw_missile",
       "source": "maisara-caverns",
       "type": "raktul-vessel-of-souls",
-      "aoe": true
+      "aoe": true,
+      "avoidable": true
     },
     {
       "id": 1279995,
@@ -2500,6 +2503,37 @@
       "source": "the-worldcore",
       "type": "azhemoth",
       "aoe": true
+    },
+    {
+      "id": 1312261,
+      "name": "Void Spit",
+      "icon": "inv_cosmicvoid_missile",
+      "source": "the-worldcore",
+      "type": "vixilath",
+      "aoe": true,
+      "dispelType": "magic",
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 270849,
+              "kind": "npc",
+              "children": "Winged Horror"
+            }
+          },
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 276341,
+              "kind": "npc",
+              "children": "Winged Horror"
+            }
+          }
+        ]
+      ]
     },
     {
       "id": 1315707,
@@ -4151,6 +4185,14 @@
       "avoidable": true
     },
     {
+      "id": 1324915,
+      "name": "Abyssal Crush",
+      "icon": "inv_12_dh_void_ability_impendingapocalypse",
+      "source": "the-worldcore",
+      "type": "kethrezar-oblivions-grasp",
+      "aoe": true
+    },
+    {
       "id": 1324942,
       "name": "Shattering Slam",
       "icon": "ability_evoker_seismicslam",
@@ -4174,6 +4216,14 @@
       "source": "the-stonecore",
       "type": "slabhide",
       "dispelType": "bleed"
+    },
+    {
+      "id": 1325041,
+      "name": "Abyssal Crush",
+      "icon": "inv_12_dh_void_ability_impendingapocalypse",
+      "source": "the-worldcore",
+      "type": "kethrezar-oblivions-grasp",
+      "aoe": true
     },
     {
       "id": 1325258,
@@ -4819,6 +4869,35 @@
       "avoidable": true
     },
     {
+      "id": 1327502,
+      "name": "Whispers of Fate",
+      "icon": "inv_cosmicvoid_debuff",
+      "source": "the-worldcore",
+      "type": "vixilath",
+      "aoe": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278709,
+              "kind": "npc",
+              "children": "The Oracle"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1327510,
+      "name": "Shuddering Tremor",
+      "icon": "inv_112_raidtrinkets_blobofswirlingvoid_purple",
+      "source": "the-worldcore",
+      "type": "vixilath",
+      "aoe": true
+    },
+    {
       "id": 1327591,
       "name": "Blood Harvest",
       "icon": "ability_rogue_bloodsplatter",
@@ -5012,6 +5091,27 @@
               "id": 184022,
               "kind": "npc",
               "children": "Stonevault Geomancer"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1327922,
+      "name": "Jagged Fists",
+      "icon": "spell_shadow_lifedrain",
+      "source": "the-worldcore",
+      "type": "azhemoth",
+      "dispelType": "bleed",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 273091,
+              "kind": "npc",
+              "children": "Azerite Shardling"
             }
           }
         ]
@@ -5238,6 +5338,49 @@
         ]
       ],
       "interruptible": true
+    },
+    {
+      "id": 1328247,
+      "name": "Explode",
+      "icon": "inv_azerite-explosion",
+      "source": "the-worldcore",
+      "type": "azhemoth",
+      "aoe": true,
+      "interruptible": true,
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278941,
+              "kind": "npc",
+              "children": "Explosive Geode"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1328249,
+      "name": "Splintering Shield",
+      "icon": "inv__glowing-azerite-geode",
+      "source": "the-worldcore",
+      "type": "azhemoth",
+      "dispelType": "magic",
+      "notes": [
+        [
+          "Via ",
+          {
+            "component": "WowheadLink",
+            "props": {
+              "id": 278941,
+              "kind": "npc",
+              "children": "Explosive Geode"
+            }
+          }
+        ]
+      ]
     },
     {
       "id": 1328345,
@@ -5660,6 +5803,14 @@
       "id": 1331633,
       "name": "Holographic Crash",
       "icon": "inv_ingot_titansteel_blue",
+      "source": "the-worldcore",
+      "type": "forgewatcher-eccutus",
+      "aoe": true
+    },
+    {
+      "id": 1331867,
+      "name": "Stellar Reordering",
+      "icon": "8469909",
       "source": "the-worldcore",
       "type": "forgewatcher-eccutus",
       "aoe": true
