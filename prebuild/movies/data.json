@@ -2108,7 +2108,8 @@
     "metadata": {
       "genres": [
         "Science Fiction",
-        "Adventure"
+        "Drama",
+        "Action"
       ],
       "tagline": "The epic conclusion.",
       "release": {
@@ -3010,9 +3011,9 @@
         "Action",
         "Adventure"
       ],
-      "tagline": "",
+      "tagline": "All reigns must end.",
       "release": {
-        "day": 25,
+        "day": 24,
         "month": 3,
         "year": 2027
       },
@@ -5360,7 +5361,7 @@
       ],
       "tagline": "You've been warned.",
       "release": {
-        "day": 8,
+        "day": 7,
         "month": 4,
         "year": 2027
       },
@@ -5863,13 +5864,34 @@
   },
   {
     "seen": false,
+    "id": 940009,
+    "title": "Ray Gunn",
+    "metadata": {
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "tagline": "Everyone's a suspect.",
+      "release": {
+        "day": 2,
+        "month": 12,
+        "year": 2026
+      },
+      "runtime": 120
+    },
+    "favorite": false
+  },
+  {
+    "seen": false,
     "id": 1425859,
     "title": "Remain",
     "metadata": {
       "genres": [
         "Romance",
         "Mystery",
-        "Horror"
+        "Thriller"
       ],
       "tagline": "Trust the unknown.",
       "release": {
@@ -7672,7 +7694,8 @@
     "favorite": false,
     "metadata": {
       "genres": [
-        "Horror"
+        "Horror",
+        "Thriller"
       ],
       "tagline": "Darkness must be hunted.",
       "release": {
@@ -8081,6 +8104,46 @@
     },
     "favorite": false,
     "seen": true
+  },
+  {
+    "seen": true,
+    "id": 1300968,
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "metadata": {
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "tagline": "Welcome to the Second Quarter Quell.",
+      "release": {
+        "day": 18,
+        "month": 11,
+        "year": 2026
+      },
+      "runtime": 159
+    },
+    "favorite": false
+  },
+  {
+    "seen": false,
+    "id": 695721,
+    "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+    "metadata": {
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "tagline": "Everyone hungers for something.",
+      "release": {
+        "day": 15,
+        "month": 11,
+        "year": 2023
+      },
+      "runtime": 157
+    },
+    "favorite": false
   },
   {
     "title": "The Killer",
