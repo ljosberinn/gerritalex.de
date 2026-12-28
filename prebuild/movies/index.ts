@@ -6,9 +6,31 @@ import {
   type TMDBSharedResponseFields,
   TMDB_IMAGE_BASE,
 } from '../common.ts';
-import data from './data.json' with { type: 'json' };
+import json from './data.json' with { type: 'json' };
 import { resolve } from 'path';
 import { writeFile, stat } from 'fs/promises';
+
+// Explicit rather than inferred: the import rewrites data.json, so its inferred type changes between builds.
+type MovieEntry = {
+  id?: number | null;
+  title: string;
+  name?: string;
+  seen?: boolean;
+  favorite?: boolean;
+  imageMissing?: boolean;
+  metadata?: {
+    genres: string[];
+    tagline: string;
+    release: {
+      day: number | null;
+      month: number | null;
+      year: number | null;
+    };
+    runtime: number;
+  } | null;
+};
+
+const data: MovieEntry[] = json;
 
 function warn(...args: unknown[]) {
   console.log(`[Movies]`, ...args);
@@ -37,8 +59,8 @@ async function findEntryByName(name: string): Promise<Nullable<PaginatedMovieRes
   );
 }
 
-async function establishId(dataset: (typeof data)[number]): Promise<null | number> {
-  if ('id' in dataset && dataset.id !== null) {
+async function establishId(dataset: MovieEntry): Promise<null | number> {
+  if (typeof dataset.id === 'number') {
     return dataset.id;
   }
 
@@ -150,7 +172,6 @@ export async function doMoviesImport(): Promise<{ from: string; to: string }[]> 
     };
 
     if (!('favorite' in dataset)) {
-      // @ts-expect-error this is fine
       dataset.favorite = false;
     }
 
@@ -174,7 +195,6 @@ export async function doMoviesImport(): Promise<{ from: string; to: string }[]> 
         delete dataset.imageMissing;
       }
     } catch {
-      // @ts-expect-error this is fine
       dataset.imageMissing = true;
     }
   }
