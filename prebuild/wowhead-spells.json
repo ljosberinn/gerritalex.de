@@ -135,6 +135,10 @@
     "name": "Azure Strike",
     "icon": "ability_evoker_azurestrike"
   },
+  "362980": {
+    "name": "Mastery: Giantkiller",
+    "icon": "ability_evoker_masterygiantkiller"
+  },
   "363916": {
     "name": "Obsidian Scales",
     "icon": "inv_artifact_dragonscales"
@@ -183,6 +187,10 @@
     "name": "Leaping Flames",
     "icon": "ability_evoker_pupilofalexstraza"
   },
+  "370455": {
+    "name": "Charged Blast",
+    "icon": "spell_arcane_arcanepotency"
+  },
   "370553": {
     "name": "Tip the Scales",
     "icon": "ability_evoker_tipthescales"
@@ -198,6 +206,10 @@
   "370819": {
     "name": "Scorching Embers",
     "icon": "spell_fire_burnout"
+  },
+  "370821": {
+    "name": "Scintillation",
+    "icon": "spell_arcane_arcane03"
   },
   "370837": {
     "name": "Engulfing Blaze",
@@ -263,6 +275,10 @@
     "name": "Ancient Flame",
     "icon": "inv_elemental_mote_fire01"
   },
+  "375757": {
+    "name": "Eternity's Span",
+    "icon": "spell_arcane_arcanetorrent"
+  },
   "375777": {
     "name": "Causality",
     "icon": "spell_azerite_essence_16"
@@ -286,6 +302,10 @@
   "384827": {
     "name": "Call Hyenas",
     "icon": "ability_hunter_pet_hyena"
+  },
+  "386283": {
+    "name": "Catalyze",
+    "icon": "spell_fire_masterofelements"
   },
   "387103": {
     "name": "Ruin",
@@ -898,6 +918,14 @@
   "1263824": {
     "name": "Consumption",
     "icon": "inv_axe_2h_artifactmaw_d_01"
+  },
+  "1265802": {
+    "name": "Shattering Stars",
+    "icon": "ability_evoker_chargedblast"
+  },
+  "1265826": {
+    "name": "Star Salvo",
+    "icon": "inv12_ability_mage_arcanesalvo"
   },
   "1265867": {
     "name": "Azure Sweep",
