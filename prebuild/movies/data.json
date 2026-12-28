@@ -1203,6 +1203,25 @@
     "favorite": false
   },
   {
+    "seen": false,
+    "id": 809167,
+    "title": "BRZRKR",
+    "metadata": {
+      "genres": [
+        "Action"
+      ],
+      "tagline": "",
+      "release": {
+        "day": null,
+        "month": null,
+        "year": null
+      },
+      "runtime": 0
+    },
+    "favorite": false,
+    "imageMissing": true
+  },
+  {
     "title": "Bunraku",
     "id": 30618,
     "metadata": {
