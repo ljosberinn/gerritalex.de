@@ -1556,25 +1556,6 @@
     "favorite": false
   },
   {
-    "title": "Constantine 2",
-    "id": 570678,
-    "seen": false,
-    "metadata": {
-      "genres": [
-        "Fantasy",
-        "Horror"
-      ],
-      "tagline": "",
-      "release": {
-        "day": null,
-        "month": null,
-        "year": null
-      },
-      "runtime": 0
-    },
-    "favorite": false
-  },
-  {
     "title": "Control",
     "id": 5708,
     "metadata": {
@@ -9912,7 +9893,7 @@
   {
     "title": "Wicked City",
     "id": 21453,
-    "seen": false,
+    "seen": true,
     "metadata": {
       "genres": [
         "Animation",
