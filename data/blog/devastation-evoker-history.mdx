@@ -1,9 +1,9 @@
 ---
-title: Is Devastation Evoker a good spec ?
+title: Is Devastation Evoker a good spec?
 date: '2026-12-28'
 tags: ['wow', 'evoker', 'devastation']
 draft: false
-summary: 'A comprehensive breakdown of Devastations failings and opportunities to fix them'
+summary: "A comprehensive breakdown of Devastation Evoker's failings and opportunities to fix them"
 authors: ['baumritter']
 layout: PostBanner
 images: ['/static/images/is-dev-good/good_spec.png']
@@ -12,18 +12,22 @@ includeImageInPreview: true
 
 > [!Note] _This read expects you to be familiar with DPS Evokers at a high level of play. It is not an introductory text._
 
-## What is this ?
+## What is this?
 
-Heya, Baumritter here again with another deep dive into why I think <DevastationEvoker abbreviated/> is just kinda whack right now.
-This serves as a full breakdown as to what I think <DevastationEvoker abbreviated/>'s problems are, of which there a plenty. I will somewhat limit myself to the problems that are popular.
+Heya, Baumritter here again with another deep dive into why I think <DevastationEvoker /> is just kinda whack right now.
+This serves as a full breakdown as to what I think <DevastationEvoker abbreviated/>'s problems are, of which there are plenty. I will somewhat limit myself to the problems that are popular.
 
 ## Table of Contents
 
-<TOCInline toHeading={3} toc={props.toc} exclude={['Table of Contents', 'What is this ?']} />
+<TOCInline toHeading={3} toc={props.toc} exclude={['Table of Contents', 'What is this?']} />
 
 ## Fillers & Empowers
 
-Devastation has always had a particular quirk: Most of its damage is dealt with its spenders (<Disintegrate/> & <Pyre/>) while the other spells tend to be anything from reasonably powerful to almost cosmetic. This isn't necessarily bad in itself but when one of the most common complaints ends up being "My fillers/empowers don't feel like they do anything" it kind of should be addressed.
+<DevastationEvoker /> has always had a particular quirk: Most of its damage is dealt with its
+spenders - <Disintegrate /> & <Pyre /> - while the other spells tend to be anything from reasonably
+powerful to almost cosmetic. This isn't necessarily bad in itself but when one of the most common
+complaints ends up being "My fillers/empowers don't feel like they do anything" it kind of should be
+addressed.
 
 The biggest perpetrator of this problem are the empower spells, which also happen to be the core feature of the Evoker class. Both empower spells have a slew of mechanics attached to them which makes sure that they are always relevant but that doesn't help when your damage distribution ends up looking like this:
 
@@ -31,33 +35,33 @@ The biggest perpetrator of this problem are the empower spells, which also happe
   Current single target damage distribution for <Scalecommander /> as found in SimC
 </Figure>
 
-In short: Empowers should feel impactful and they should be a major part of your damage distribution (>35%).
+In short: Empowers should feel impactful and they should be a major part of your damage distribution - more than 35%.
 Right now this simply isn't the case.
 
 <FireBreath /> is steadily hampered by <Flameshaper /> overly relying on its output, in turn making
-it hard for it be good for <Scalecommander />. Upranking <FireBreath /> doesn't really feel like
+it hard for it to be good for <Scalecommander />. Upranking <FireBreath /> doesn't really feel like
 anything because shifting the damage to be more instant just isn't an interesting mechanic.
 
 <EternitySurge /> on the other hand is simply tuned badly. Midnight Season 2 has shown us a version
 of it where the ranks matter and properly using it to hit all mobs available is a very nice
 addition. Unfortunately this is DOA with Season 3.
 
-On the other side of the pond, theres the filler spells. These poor wretches constantly struggle with a few problems:
+On the other side of the pond, there's the filler spells. These poor wretches constantly struggle with a few problems:
 
-1. If they overtake your spenders in priority they simply feel awkward because of the established loop of essence sepcnding.
-2. The procs (<LeapingFlames/>, <Burnout/>, <AzureSweep/>) feel like nothing since they don't do any amount of damage.
+1. If they overtake your spenders in priority they simply feel awkward because of the established loop of essence spending.
+2. The procs - <LeapingFlames />, <Burnout />, <AzureSweep /> - feel like nothing since they don't do any amount of damage.
 3. The fillers have no rotational synergy other than generating <EssenceBurst/>.
 
 All these problems combine into an experience which can be summarized by the community sentiment whenever one of them gains power:
 
-> Ew, I am gonna have to cast Living Flame / Azure Strike over Disintegrate?
+> Ew, I am gonna have to cast <LivingFlame /> / <AzureStrike /> over <Disintegrate />?
 
-So how do we address all this ?
+So how do we address all this?
 
 ### Fix 1: Go, Go, Gadget: Filler Proc Output/Synergy
 
 It is entirely OK for the fillers to be weak, but their procs can't be. The easiest way to address several problems at once is to integrate the filler procs into the rotation by adding synergies or just simply making them strong enough to feel good when cast.
-Heres an example of what this could look like:
+Here's an example of what this could look like:
 
 - <AzureSweep />: Now does additional damage to enemies recently struck by <EternitySurge />.
 - <Burnout />: Now does 50% increased damage and does 50% of its damage to enemies within 8yds.
@@ -65,28 +69,26 @@ Heres an example of what this could look like:
 
 All of these changes intend to make the fillers feel more exciting to press while also not adding so much power that you suddenly start doing awkward stuff.
 
-Also while on the topic of <AzureSweep/>: I do think most of the <EternitySurge/>-related talents should probably also have some interaction with <AzureSweep/> because as it stands right now, <AzureSweep/> is sort of detached from the tree, aside from the odd <ChargedBlast/> interaction that actually no cares about.
+Also while on the topic of <AzureSweep/>: I do think most of the <EternitySurge/>-related talents should probably also have some interaction with <AzureSweep/> because as it stands right now, <AzureSweep/> is sort of detached from the tree, aside from the odd <ChargedBlast/> interaction that actually no one cares about.
 
 ### Fix 2: The pacification of bad talents aka "Upranking is fun, Stop ruining it"
 
-The reason why empowers often feel awkward is the current talents which make upranking worth/not worth. Upranking is a integral part of the AoE rotation and being entirely locked out of it just makes it more drab than it needs to be.
+The reason why empowers often feel awkward is the current talents which make upranking worth/not worth. Upranking is an integral part of the AoE rotation and being entirely locked out of it just makes it more drab than it needs to be.
 These talents and their problems are:
 
 #### <EternitysSpan />
 
 <EternitySurge /> without this talent is horrendously weak and you also lose much of the passive
-cleave that is at the core of <DevastationEvoker abbreviated />
-'s damage profile.
+cleave that is at the core of the <DevastationEvoker abbreviated /> damage profile.
 
-This talent should just be part of <EternitySurge />
-'s base version. It already is almost entirely pointless for the talent pathing.
+This talent should just be part of the base version of <EternitySurge />. It already is almost entirely pointless for the talent pathing.
 
 #### <ShatteringStar /> / <StarSalvo />
 
 <ShatteringStar /> is intended to be the equalizer making upranking of <EternitySurge /> exciting
 but it ends up being a nothing-burger. Its base variant provides a pitiful priority damage increase,
 while the second talent just makes it a standard AoE damage increase. There is essentially no reason
-for these talent tree to not look like this.
+for this talent tree to not look like this.
 
 <Figure src="/static/images/is-dev-good/star_tree_mockup.png">
   Starless talent tree with the same function as <ShatteringStar />
@@ -96,7 +98,7 @@ This excessive simplification serves to explain an additional point which I have
 
 > The current combination of <ShatteringStar/> and <StarSalvo/> is counterproductive.
 
-If there is something that <DevastationEvoker abbreviated/> is missing currently then its some kind of priority damage. <ShatteringStar/> does sort of offer this (ignoring that it would need a gargantuan buff (>100%) for that to matter). <StarSalvo/> takes this and just turns it into more indiscriminate AoE which is something that <DevastationEvoker abbreviated/> already has on basically every spell and as such really isn't something that moves the needle.
+If there is something that <DevastationEvoker abbreviated/> is missing currently then it's some kind of priority damage. <ShatteringStar/> does sort of offer this, ignoring that it would need a gargantuan buff of more than 100% for that to matter. <StarSalvo/> takes this and just turns it into more indiscriminate AoE which is something that <DevastationEvoker abbreviated/> already has on basically every spell and as such really isn't something that moves the needle.
 
 I could ramble on a bit longer to build suspense, but to keep it brief: The three talents should go all in on the priority damage as it is something that is sorely missed right now. Here's what I would think this could look like.
 
@@ -104,9 +106,9 @@ I could ramble on a bit longer to build suspense, but to keep it brief: The thre
   Starless talent tree with <StarSalvo /> changed.
 </Figure>
 
-To summarize after this tangent, <ShatteringStar /> doesn't really offer anything other than visual garbage with a inferior visual effect to <EternitySurge /> and a deeply confused function, and could probably be reworked into something more coherent with minimal effort or be replaced by blue talents that interact with <Disintegrate />, <EternitySurge />, <AzureSweep /> and <AzureStrike />.
+To summarize after this tangent, <ShatteringStar /> doesn't really offer anything other than visual garbage with an inferior visual effect to <EternitySurge /> and a deeply confused function, and could probably be reworked into something more coherent with minimal effort or be replaced by blue talents that interact with <Disintegrate />, <EternitySurge />, <AzureSweep /> and <AzureStrike />.
 
-#### <ScorchingEmbers/> /<ConsumeFlame/>
+#### <ScorchingEmbers /> / <ConsumeFlame />
 
 <ScorchingEmbers /> lies at the core of many <FireBreath /> related problems because it
 overcentralizes the duration aspect of <FireBreath /> and as such makes upranking <FireBreath />
@@ -121,23 +123,21 @@ Ideally both talents should be adjusted so that upranking at least gains some of
 
 For <ScorchingEmbers /> this could come in the way of a disconnected damage debuff that isn't tied to <FireBreath/>'s duration.
 
-For <ConsumeFlame/> it probably is as simple as just applying a damage modifier to the converted <FireBreath/> duration thats lower than the <Disintegrate/> modifier but higher than the <Pyre/> modifier so we avoid the dreaded max rank Single Target <FireBreath/> spam.
+For <ConsumeFlame/> it probably is as simple as just applying a damage modifier to the converted <FireBreath/> duration that's lower than the <Disintegrate/> modifier but higher than the <Pyre/> modifier so we avoid the dreaded max rank Single Target <FireBreath/> spam.
 
 ## The Mastery Problem
 
-<Giantkiller /> has been <DevastationEvoker abbreviated />
-'s mastery since day one. Unfortunately it also has not received any love for almost the entirety of
-its lifetime.
+<Giantkiller /> has been the <DevastationEvoker abbreviated /> mastery since day one. Unfortunately
+it also has not received any love for almost the entirety of its lifetime.
 
-In my humble opinion, <Giantkiller/> stands at the core as <DevastationEvoker abbreviated />
-'s most questionable mechanic, because it inherently offers a rather high amount of burst and as such the rest of the kit cannot really have much of it. It goes even further than that because our main cooldown, <Dragonrage/>, is basically entirely powered by <Giantkiller/> and as such always feels weak when no on-use mastery trinkets are available. <RisingFury/> somewhat alleviates this by adding a large power budget thats not tied to <Giantkiller/> but this just shows how little the mastery actually matters. It informs no gameplay decisions (targetting the higher hp mob is either done anyway or actively discouraged by mobs requiring full focus) and is more of a hindrance to the rest of the kit because of the aforementioned burst limitations. It essentially is a worse version of <DevourerDemonHunter/>'s mastery.
+In my humble opinion, <Giantkiller/> stands at the core as the most questionable mechanic of <DevastationEvoker abbreviated />, because it inherently offers a rather high amount of burst and as such the rest of the kit cannot really have much of it. It goes even further than that because our main cooldown, <Dragonrage/>, is basically entirely powered by <Giantkiller/> and as such always feels weak when no on-use mastery trinkets are available. <RisingFury/> somewhat alleviates this by adding a large power budget that's not tied to <Giantkiller/> but this just shows how little the mastery actually matters. It informs no gameplay decisions - targeting the higher hp mob is either done anyway or actively discouraged by mobs requiring full focus - and is more of a hindrance to the rest of the kit because of the aforementioned burst limitations. It essentially is a worse version of <DevourerDemonHunter/>'s mastery.
 
 Many have already suggested <Giantkiller/> to be replaced by something simpler and more akin to other classes like a generic empower damage buff or the ever-popular <ObsidianShards/>.
 I am personally fine with either as long as something gets done.
 
 ## The Apex Problem
 
-And since I mentioned <RisingFury/> lets deal with it real quick:
+And since I mentioned <RisingFury/> let's deal with it real quick:
 
 At its core <RisingFury/> is good. It offers more power during <Dragonrage/> and introduces one of the best flexible spells in recent history, <UnboundFlame/>.
 
@@ -145,11 +145,11 @@ However the way it works is just deeply tortured:
 
 ### Problem 1: The Ramp
 
-The ramp accounts for 2/3's of your cooldown and this leads to all kind of problems.
+The ramp accounts for 2/3 of your cooldown and this leads to all kinds of problems.
 
 - <Dragonrage /> doesn't really feel like a cooldown during the ramp
 - Delaying trinkets for the max ramp is both unfun and annoying since they tend to outlast <Dragonrage/> when timed for maximum stacks.
-- In short lived AoE situations, your just can't put out as much damage as you want to since you either get the maximum power of <Dragonrage/> or the triple <Pyre/> which is still a significant amount of damage to disregard.
+- In short lived AoE situations, you just can't put out as much damage as you want to since you either get the maximum power of <Dragonrage/> or the triple <Pyre/> which is still a significant amount of damage to disregard.
 
 The solution to this is basically already implemented in the form of the tier set for Midnight Season 3, so I am not gonna lose much time on suggesting anything else.
 
@@ -163,7 +163,7 @@ more damage.
 
 ### Summary of the Apex
 
-Overall <RisingFury /> is a good mechanic but it lacks refinement. It has the potential to make <Dragonrage/> feel like a strong cooldown and offering <UnboundFlame/> which is a good, strong and flexible spell for the downtime windows, which is something that is expressely welcomed on <DevastationEvoker abbreviated/> since all of its spells are stuck in a "cast on cooldown to keep the snowball rolling"-loop.
+Overall <RisingFury /> is a good mechanic but it lacks refinement. It has the potential to make <Dragonrage/> feel like a strong cooldown and offering <UnboundFlame/> which is a good, strong and flexible spell for the downtime windows, which is something that is expressly welcomed on <DevastationEvoker abbreviated/> since all of its spells are stuck in a "cast on cooldown to keep the snowball rolling"-loop.
 
 ## Untaken and Unloved Talents
 
@@ -177,7 +177,7 @@ For the sake of not repeating myself, see the [Fillers & Empowers](#fix-1-go-go-
 
 And here are the other talents that I take issue with:
 
-#### Feed The Flames
+#### <FeedTheFlames />
 
 <FeedTheFlames /> is the last remaining remnant of <Firestorm /> and unfortunately it currently is
 barely taken. This comes down to it being too weak to compensate the Single Target damage loss in M+
@@ -187,13 +187,13 @@ having no interaction with <LivingFlame /> at all.
 
 This weird quirk also happens to inform my idea of how to solve the issues the talent has. By adding <LivingFlame/> hits to the generators and spenders for <FeedTheFlames/> we simultaneously make the pathing better and offer the much needed Single Target interaction.
 
-#### Charged Blast
+#### <ChargedBlast />
 
 For a quick example for a talent that doesn't exactly fit this category, we have: <ChargedBlast/>
 
-<ChargedBlast /> in theory is entirely fine as is but has one problem. The amount o stacks generated
-by your blue spells has skyrocketed with the introduction of <Scalecommander /> and the stack-cap
-has not been adjusted accordingly. To exemplify the problem real quick:
+<ChargedBlast /> in theory is entirely fine as is but has one problem. The amount of stacks
+generated by your blue spells has skyrocketed with the introduction of <Scalecommander /> and the
+stack-cap has not been adjusted accordingly. To exemplify the problem real quick:
 
 <table>
   <tbody>
@@ -227,7 +227,7 @@ has not been adjusted accordingly. To exemplify the problem real quick:
     </tr>
     <tr>
       <td>
-        <MassDisintegrate /> + <Scintillation /> + <EternitysSpan />+ <ShatteringStar />
+        <MassDisintegrate /> + <Scintillation /> + <EternitysSpan /> + <ShatteringStar />
       </td>
       <td>20 + 6 + 3</td>
     </tr>
@@ -247,24 +247,27 @@ As you can see even a single <MassDisintegrate/> already fills the cap entirely 
   Amount of generated and overflowed stacks for a 4T5min scenario
 </Figure>
 
-All this is to simply say: The cap of stacks should reallistically be high enough to allow a Rank 4 <EternitySurge/> and a <MassDisintegrate/> cast with all generating talents without overcapping by 100%. To put this into numbers, this would be a cap of exactly 48 stacks (32 from <MassDisintegrate/> and 16 from <EternitySurge/>) which can be rounded to a nice and even 50.
+All this is to simply say: The cap of stacks should realistically be high enough to allow a Rank 4 <EternitySurge/> and a <MassDisintegrate/> cast with all generating talents without overcapping by 100%. To put this into numbers, this would be a cap of exactly 48 stacks - 32 from <MassDisintegrate /> and 16 from <EternitySurge /> - which can be rounded to a nice and even 50.
 
-#### Ruby Embers
+#### <RubyEmbers />
 
-Frankly this talent is just absurdly weak. It barely beats the class talents in power and has been a major thorn in our back for basically the entire life time. This could be solved by adding some real damage to the talent (percentage based damage scaling) or adding more spells to trigger the talent in the first place (<UnboundFlame/> and <Pyre/> being the prime targets).
+Frankly this talent is just absurdly weak. It barely beats the class talents in power and has been a major thorn in our back for basically its entire lifetime. This could be solved by adding some real damage to the talent - percentage based damage scaling - or adding more spells to trigger the talent in the first place, <UnboundFlame /> and <Pyre /> being the prime targets.
 
-#### Power Nexus
+#### <PowerNexus />
 
-Power Nexus is one of those talents that is just nice to have because it smoothens out the awkward essence amount, but it can never be taken since its positioning competes with too many better nodes. The best option is probably to move it in front of the first gate since it really is just nice to have.
+<PowerNexus /> is one of those talents that is just nice to have because it smoothens out the
+awkward essence amount, but it can never be taken since its positioning competes with too many
+better nodes. The best option is probably to move it in front of the first gate since it really is
+just nice to have.
 
-#### Azure and Ruby Essence Burst
+#### Azure and Ruby <EssenceBurst />
 
 I don't think these two talents need much elaboration and as such I will simply say that they should be one talent and leave it there.
 
-## Hero Talents: An extension of the class ?
+## Hero Talents: An extension of the class?
 
-I am gonna preface this section by saying that is is gonna read very ranty and it is absolutely intended to be read as such. The reasoning should become obvious if you recall the history of the hero talents for <DevastationEvoker abbreviated/>.
-The hero talents don't feel like the extensions they were advertised as. For <DevastationEvoker abbreviated/> in particular they feel more like the completion of unfinished base mechanics that the developers never got around to implement (<DeepBreath/> & <MassDisintegrate/>). While on the topic of <Scalecommander/>:
+I am gonna preface this section by saying that this is gonna read very ranty and it is absolutely intended to be read as such. The reasoning should become obvious if you recall the history of the hero talents for <DevastationEvoker abbreviated/>.
+The hero talents don't feel like the extensions they were advertised as. For <DevastationEvoker abbreviated/> in particular they feel more like the completion of unfinished base mechanics that the developers never got around to implement - <DeepBreath /> & <MassDisintegrate />. While on the topic of <Scalecommander/>:
 
 ### Scalecommander
 
@@ -272,24 +275,24 @@ The hero talents don't feel like the extensions they were advertised as. For <De
 <Bombardments />, which are worthy of their own paragraph with how much garbage they have caused.
 The first problem comes from how <Scalecommander /> currently is implemented. Right now the rotation
 is essentially "full" which leaves very little room for the seasonal adjustment. The effects could
-be seen in Midnight Season 1 where fitting 2 <AzureSweep />
-'s into each Empower-cycle quickly got annoying, and they can also be seen in Midnight Season 3
-where essentially the same is happening for <LivingFlame /> (The problem being a result of the
-addition of both <UnboundFlame /> and the increased <LivingFlame /> focus, not either on its own).
-All this is to say that the current amount of spenders that <Scalecommander /> has access to is a
-problem with wide reaching consequences which cannot be fixed easily.
+be seen in Midnight Season 1 where fitting 2 <AzureSweep /> casts into each Empower-cycle quickly
+got annoying, and they can also be seen in Midnight Season 3 where essentially the same is happening
+for <LivingFlame /> - the problem being a result of the addition of both <UnboundFlame /> and the
+increased <LivingFlame /> focus, not either on its own. All this is to say that the current amount
+of spenders that <Scalecommander /> has access to is a problem with wide reaching consequences which
+cannot be fixed easily.
 
-<Bombardments /> on the other hand are essentially non-existant. Their damage is pitiful, the
-interactions they offer have largely been removed (good riddance) and most of the unique and quirky
-additions they offer to the function of a basic DoT-effect could easily be removed and no one would
-miss them. The entire mechanic of being externally triggered instead of a timed DoT has been a bad
-idea from the start and the additional scaling issues (<Bombardments /> scale of the stats of the
-person that triggered the damage event) just make it inconsistent. Lastly they introduce the least
-fun aspect of the game: Attribution in damage meters.
+<Bombardments /> on the other hand are essentially non-existent. Their damage is pitiful, the
+interactions they offer have largely been removed - good riddance - and most of the unique and
+quirky additions they offer to the function of a basic DoT-effect could easily be removed and no one
+would miss them. The entire mechanic of being externally triggered instead of a timed DoT has been a
+bad idea from the start and the additional scaling issues - <Bombardments /> scale off the stats of
+the person that triggered the damage event - just make it inconsistent. Lastly they introduce the
+least fun aspect of the game: Attribution in damage meters.
 
-I cannot understate how unnecessary this whole problem is
+I cannot overstate how unnecessary this whole problem is
 and how often I had to explain to people that the only reason I wasn't doing as much damage as they
-think I should be doing is because someone decided that hiding your damage on other peoples damage
+think I should be doing is because someone decided that hiding your damage on other people's damage
 bars is a fun and interactive mechanic. This also extends to the entirety of the non-support of <AugmentationEvoker abbreviated/> in damage meters.
 Exactly no one thinks that it is fun that you either cannot gauge anything from damage meters for these support events.
 
@@ -297,7 +300,7 @@ Exactly no one thinks that it is fun that you either cannot gauge anything from 
 addition except for one small problem: Why the hell are we 5 seasons into this option existing and
 <Flameshaper /> and <Chronowarden /> still have to deal with the nightmare that is the ground
 targeted version of <DeepBreath />. It truly baffles me that no one has seen the overwhelming amount
-of feedback in this regard and has decided: "Yeah lets keep the old version."
+of feedback in this regard and has decided: "Yeah let's keep the old version."
 
 Lastly I am gonna lose a few words on the absolute worst talent I have ever seen: <Onslaught/>.
 I don't think I need to explain why I explicitly mention this talent, but I am just gonna make it short:
@@ -312,17 +315,16 @@ Otherwise <Flameshaper/> really doesn't offer all that much:
 - <TwinFlame /> has a nice visual effect and could've served as a DoT spreader effect or even just
   the cleave equalizer that the two hero talents clearly need. It is absolutely wasted tho since the
   trigger effect is "When <EssenceBurst /> is consumed" which is honestly the worst possible outcome
-  since not only is it not fun to optimize for, it also is geniunely miserable to play around and
-  the payoff is bad. <TwinFlame /> would've been much better as a <Scintillation />
-  -like effect for all red projectile spells (<Pyre />, <LivingFlame />, <UnboundFlame />
-  ).
+  since not only is it not fun to optimize for, it also is genuinely miserable to play around and
+  the payoff is bad. <TwinFlame /> would've been much better as an effect similar to
+  <Scintillation /> for all red projectile spells: <Pyre />, <LivingFlame /> and <UnboundFlame />.
 - <ConsumeFlame /> is an interesting mechanic but conflicts too much with the upranking of empowers
   to be considered good imo. In theory it is a nice addition but essentially it is just a worse
   version of <Catalyze />.
 - <ConduitOfFlame /> is a constant thorn in our side because when it is active it is a nice
   addition. But when it is inactive you just feel like you lost 10% of your output for no reason.
-  And for whatever reason it is tied to enemy health without a <Tyranny />
-  -like override during <Dragonrage />. This just leads to cases like **Coiled Altar** where the
-  damage amp is in a window where the boss is constantly below 50% and it feels horrible.
+  And for whatever reason it is tied to enemy health without an override similar to <Tyranny />
+  during <Dragonrage />. This just leads to cases like **Coiled Altar** where the damage amp is in a
+  window where the boss is constantly below 50% and it feels horrible.
 
 Overall <Flameshaper/> just doesn't sell the fantasy of a fire-focused dracthyr that can manipulate flame at will instead it feels like someone threw a canister of gasoline into your flames and called it a day. The aspects of manipulation, like spreading, changing effects and improving the core are just sorely missed. <Flameshaper/> stays a massive disappointment and none of the extensive feedback which I have given over the last two seasons has ever been used in the slightest so I am just gonna assume that it will stay in this state until hero talents inevitably get scrapped.
