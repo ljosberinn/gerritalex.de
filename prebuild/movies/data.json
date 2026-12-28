@@ -1148,6 +1148,45 @@
     "seen": false
   },
   {
+    "seen": true,
+    "id": 78,
+    "title": "Blade Runner",
+    "metadata": {
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Thriller"
+      ],
+      "tagline": "Man has made his match ...now it's his problem.",
+      "release": {
+        "day": 25,
+        "month": 6,
+        "year": 1982
+      },
+      "runtime": 118
+    },
+    "favorite": false
+  },
+  {
+    "seen": true,
+    "id": 335984,
+    "title": "Blade Runner 2049",
+    "metadata": {
+      "genres": [
+        "Science Fiction",
+        "Drama"
+      ],
+      "tagline": "The key to the future is finally unearthed.",
+      "release": {
+        "day": 4,
+        "month": 10,
+        "year": 2017
+      },
+      "runtime": 164
+    },
+    "favorite": false
+  },
+  {
     "title": "Blue Spring",
     "id": 33333,
     "metadata": {
@@ -1201,6 +1240,25 @@
       "runtime": 104
     },
     "favorite": false
+  },
+  {
+    "seen": false,
+    "id": 809167,
+    "title": "BRZRKR",
+    "metadata": {
+      "genres": [
+        "Action"
+      ],
+      "tagline": "",
+      "release": {
+        "day": null,
+        "month": null,
+        "year": null
+      },
+      "runtime": 0
+    },
+    "favorite": false,
+    "imageMissing": true
   },
   {
     "title": "Bunraku",
@@ -1477,6 +1535,25 @@
     "seen": true
   },
   {
+    "seen": false,
+    "id": 220289,
+    "title": "Coherence",
+    "metadata": {
+      "genres": [
+        "Thriller",
+        "Science Fiction"
+      ],
+      "tagline": "Rearrange your brain.",
+      "release": {
+        "day": 6,
+        "month": 4,
+        "year": 2014
+      },
+      "runtime": 89
+    },
+    "favorite": false
+  },
+  {
     "seen": true,
     "id": 1375646,
     "favorite": false,
@@ -1556,21 +1633,22 @@
     "favorite": false
   },
   {
-    "title": "Constantine 2",
-    "id": 570678,
-    "seen": false,
+    "seen": true,
+    "id": 686,
+    "title": "Contact",
     "metadata": {
       "genres": [
-        "Fantasy",
-        "Horror"
+        "Drama",
+        "Science Fiction",
+        "Mystery"
       ],
-      "tagline": "",
+      "tagline": "Take a journey to the heart of the universe.",
       "release": {
-        "day": null,
-        "month": null,
-        "year": null
+        "day": 11,
+        "month": 7,
+        "year": 1997
       },
-      "runtime": 0
+      "runtime": 150
     },
     "favorite": false
   },
@@ -2108,7 +2186,8 @@
     "metadata": {
       "genres": [
         "Science Fiction",
-        "Adventure"
+        "Drama",
+        "Action"
       ],
       "tagline": "The epic conclusion.",
       "release": {
@@ -3010,9 +3089,9 @@
         "Action",
         "Adventure"
       ],
-      "tagline": "",
+      "tagline": "All reigns must end.",
       "release": {
-        "day": 25,
+        "day": 24,
         "month": 3,
         "year": 2027
       },
@@ -3568,6 +3647,26 @@
     },
     "favorite": false,
     "seen": true
+  },
+  {
+    "seen": false,
+    "id": 493922,
+    "title": "Hereditary",
+    "metadata": {
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "tagline": "Every family tree hides a secret.",
+      "release": {
+        "day": 7,
+        "month": 6,
+        "year": 2018
+      },
+      "runtime": 128
+    },
+    "favorite": false
   },
   {
     "seen": true,
@@ -5360,7 +5459,7 @@
       ],
       "tagline": "You've been warned.",
       "release": {
-        "day": 8,
+        "day": 7,
         "month": 4,
         "year": 2027
       },
@@ -5863,13 +5962,34 @@
   },
   {
     "seen": false,
+    "id": 940009,
+    "title": "Ray Gunn",
+    "metadata": {
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "tagline": "Everyone's a suspect.",
+      "release": {
+        "day": 2,
+        "month": 12,
+        "year": 2026
+      },
+      "runtime": 120
+    },
+    "favorite": false
+  },
+  {
+    "seen": false,
     "id": 1425859,
     "title": "Remain",
     "metadata": {
       "genres": [
         "Romance",
         "Mystery",
-        "Horror"
+        "Thriller"
       ],
       "tagline": "Trust the unknown.",
       "release": {
@@ -6758,6 +6878,26 @@
     }
   },
   {
+    "seen": false,
+    "id": 1417668,
+    "title": "Star Wars: Starfighter",
+    "metadata": {
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "tagline": "",
+      "release": {
+        "day": 26,
+        "month": 5,
+        "year": 2027
+      },
+      "runtime": 0
+    },
+    "favorite": false
+  },
+  {
     "title": "Stargate",
     "id": 2164,
     "metadata": {
@@ -7111,6 +7251,25 @@
         "year": 2016
       },
       "runtime": 128
+    },
+    "favorite": false
+  },
+  {
+    "seen": false,
+    "id": 1317088,
+    "title": "The Assessment",
+    "metadata": {
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "tagline": "Would you pass?",
+      "release": {
+        "day": 21,
+        "month": 3,
+        "year": 2025
+      },
+      "runtime": 114
     },
     "favorite": false
   },
@@ -7546,6 +7705,26 @@
     "seen": true
   },
   {
+    "seen": false,
+    "id": 1384216,
+    "title": "The Dog Stars",
+    "metadata": {
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "tagline": "At the end of the world, no one survives alone.",
+      "release": {
+        "day": 26,
+        "month": 8,
+        "year": 2026
+      },
+      "runtime": 119
+    },
+    "favorite": false
+  },
+  {
     "title": "The Doors",
     "id": 10537,
     "metadata": {
@@ -7672,7 +7851,8 @@
     "favorite": false,
     "metadata": {
       "genres": [
-        "Horror"
+        "Horror",
+        "Thriller"
       ],
       "tagline": "Darkness must be hunted.",
       "release": {
@@ -8081,6 +8261,46 @@
     },
     "favorite": false,
     "seen": true
+  },
+  {
+    "seen": true,
+    "id": 1300968,
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "metadata": {
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "tagline": "Welcome to the Second Quarter Quell.",
+      "release": {
+        "day": 18,
+        "month": 11,
+        "year": 2026
+      },
+      "runtime": 159
+    },
+    "favorite": false
+  },
+  {
+    "seen": false,
+    "id": 695721,
+    "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+    "metadata": {
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "tagline": "Everyone hungers for something.",
+      "release": {
+        "day": 15,
+        "month": 11,
+        "year": 2023
+      },
+      "runtime": 157
+    },
+    "favorite": false
   },
   {
     "title": "The Killer",
@@ -9849,7 +10069,7 @@
   {
     "title": "Wicked City",
     "id": 21453,
-    "seen": false,
+    "seen": true,
     "metadata": {
       "genres": [
         "Animation",

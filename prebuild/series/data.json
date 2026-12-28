@@ -43,6 +43,28 @@
     "state": "finished"
   },
   {
+    "title": "1899",
+    "id": 90669,
+    "state": "finished",
+    "episodesSeen": 8,
+    "metadata": {
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "seasons": 1,
+      "tagline": "What is lost will be found.",
+      "release": {
+        "day": 17,
+        "month": 11,
+        "year": 2022
+      },
+      "episodes": 8
+    },
+    "favorite": false
+  },
+  {
     "title": "A Knight of the Seven Kingdoms",
     "id": 224372,
     "state": "upcoming",
@@ -52,14 +74,14 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "seasons": 1,
-      "tagline": "A tall tale that became legend.",
+      "seasons": 2,
+      "tagline": "Trouble behind. Trouble ahead.",
       "release": {
         "day": 18,
         "month": 1,
         "year": 2026
       },
-      "episodes": 6
+      "episodes": 12
     },
     "favorite": false,
     "episodesSeen": 0
@@ -77,8 +99,8 @@
       "seasons": 2,
       "tagline": "Warrior. Outcast. Rebel. Jedi.",
       "release": {
-        "day": 3,
-        "month": 10,
+        "day": 22,
+        "month": 8,
         "year": 2023
       },
       "episodes": 16
@@ -385,6 +407,26 @@
     "state": "abandoned"
   },
   {
+    "title": "Channel Zero",
+    "id": 67752,
+    "state": "upcoming",
+    "episodesSeen": 0,
+    "metadata": {
+      "genres": [
+        "Drama"
+      ],
+      "seasons": 4,
+      "tagline": "",
+      "release": {
+        "day": 11,
+        "month": 10,
+        "year": 2016
+      },
+      "episodes": 24
+    },
+    "favorite": false
+  },
+  {
     "title": "Chernobyl",
     "id": 87108,
     "metadata": {
@@ -425,6 +467,27 @@
     "favorite": false,
     "episodesSeen": 8,
     "state": "finished"
+  },
+  {
+    "title": "Counterpart",
+    "id": 63646,
+    "state": "upcoming",
+    "episodesSeen": 0,
+    "metadata": {
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "seasons": 2,
+      "tagline": "What if there were another you?",
+      "release": {
+        "day": 10,
+        "month": 12,
+        "year": 2017
+      },
+      "episodes": 20
+    },
+    "favorite": false
   },
   {
     "title": "Dark",
@@ -651,7 +714,7 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "seasons": 2,
+      "seasons": 3,
       "tagline": "Let the end times roll.",
       "release": {
         "day": 10,
@@ -697,9 +760,9 @@
       "seasons": 5,
       "tagline": "The fight for freedom lies beyond the stars.",
       "release": {
-        "day": 28,
-        "month": 5,
-        "year": 2026
+        "day": 1,
+        "month": 11,
+        "year": 2019
       },
       "episodes": 50
     },
@@ -737,7 +800,7 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "seasons": 4,
+      "seasons": 5,
       "tagline": "Every road leads here. No road leads out.",
       "release": {
         "day": 20,
@@ -892,13 +955,13 @@
         "Action & Adventure"
       ],
       "seasons": 1,
-      "tagline": "The boy who lived.",
+      "tagline": "The first year begins.",
       "release": {
         "day": 25,
         "month": 12,
         "year": 2026
       },
-      "episodes": 1
+      "episodes": 8
     },
     "state": "upcoming",
     "episodesSeen": 0
@@ -1431,8 +1494,8 @@
       "seasons": 1,
       "tagline": "Built to destroy. Forced to connect.",
       "release": {
-        "day": 10,
-        "month": 7,
+        "day": 15,
+        "month": 5,
         "year": 2025
       },
       "episodes": 10
@@ -2009,8 +2072,8 @@
       "seasons": 1,
       "tagline": "An epic saga of war, passion, and power set in Feudal Japan.",
       "release": {
-        "day": 23,
-        "month": 4,
+        "day": 27,
+        "month": 2,
         "year": 2024
       },
       "episodes": 10
@@ -2114,14 +2177,13 @@
       "seasons": 1,
       "tagline": "",
       "release": {
-        "day": null,
-        "month": null,
-        "year": null
+        "day": 1,
+        "month": 3,
+        "year": 2027
       },
       "episodes": 6
     },
-    "favorite": false,
-    "imageMissing": true
+    "favorite": false
   },
   {
     "title": "Squid Game",
@@ -2203,7 +2265,7 @@
         "month": 5,
         "year": 2022
       },
-      "episodes": 40
+      "episodes": 46
     },
     "favorite": true,
     "episodesSeen": 40,
@@ -2250,6 +2312,27 @@
         "year": 1997
       },
       "episodes": 214
+    },
+    "favorite": false
+  },
+  {
+    "title": "Station Eleven",
+    "id": 90972,
+    "state": "upcoming",
+    "episodesSeen": 0,
+    "metadata": {
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "seasons": 1,
+      "tagline": "The end is the beginning.",
+      "release": {
+        "day": 16,
+        "month": 12,
+        "year": 2021
+      },
+      "episodes": 10
     },
     "favorite": false
   },
@@ -2424,6 +2507,28 @@
     "favorite": false,
     "episodesSeen": 8,
     "state": "abandoned"
+  },
+  {
+    "title": "The Eternaut",
+    "id": 226362,
+    "state": "upcoming",
+    "episodesSeen": 0,
+    "metadata": {
+      "genres": [
+        "Drama",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "seasons": 1,
+      "tagline": "No one survives alone",
+      "release": {
+        "day": 30,
+        "month": 4,
+        "year": 2025
+      },
+      "episodes": 6
+    },
+    "favorite": false
   },
   {
     "title": "The Exorcist",
@@ -2813,13 +2918,13 @@
         "Drama"
       ],
       "seasons": 3,
-      "tagline": "The work never stops.",
+      "tagline": "Rise above the chaos.",
       "release": {
         "day": 9,
         "month": 1,
         "year": 2025
       },
-      "episodes": 40
+      "episodes": 45
     },
     "favorite": false,
     "episodesSeen": 0
@@ -3111,15 +3216,14 @@
     "metadata": {
       "genres": [
         "Sci-Fi & Fantasy",
-        "Action & Adventure",
         "Mystery"
       ],
       "seasons": 1,
       "tagline": "",
       "release": {
-        "day": null,
-        "month": null,
-        "year": null
+        "day": 3,
+        "month": 3,
+        "year": 2027
       },
       "episodes": 8
     },
