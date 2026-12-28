@@ -16,7 +16,8 @@ const specs = {
   'devastation-evoker': 'classicon_evoker_devastation',
   'preservation-evoker': 'classicon_evoker_preservation',
   'vengeance-demon-hunter': 'ability_demonhunter_spectank',
-  'devourer-demon-hunter': 'https://wow.zamimg.com/images/wow/icons/large/classicon_demonhunter_void.jpg',
+  'devourer-demon-hunter':
+    'https://wow.zamimg.com/images/wow/icons/large/classicon_demonhunter_void.jpg',
   'destruction-warlock': 'spell_shadow_rainoffire',
   'affliction-warlock': 'spell_shadow_deathcoil',
   'elemental-shaman': 'spell_nature_lightning',
