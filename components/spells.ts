@@ -197,4 +197,11 @@ export const spells = {
   Tyranny: { id: 376888 },
   Onslaught: { id: 441245 },
   Firestorm: { id: 369372 },
+  EternitysSpan: { id: 375757 },
+  ShatteringStar: { id: 1265802 },
+  StarSalvo: { id: 1265826 },
+  Giantkiller: { id: 362980 },
+  ChargedBlast: { id: 370455 },
+  Scintillation: { id: 370821 },
+  Catalyze: { id: 386283 },
 } satisfies Record<string, SpellEntry>;

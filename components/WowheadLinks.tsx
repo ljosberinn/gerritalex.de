@@ -75,6 +75,14 @@ export function AugmentationEvoker({ plural, abbreviated }: SpecLabelProps) {
   );
 }
 
+export function DevourerDemonHunter({ plural, abbreviated }: SpecLabelProps) {
+  return (
+    <WowheadSpecIcon spec="devourer-demon-hunter">
+      {abbreviated ? `Dev${plural ? 's' : ''}` : `Devourer Demon Hunter${plural ? 's' : ''}`}
+    </WowheadSpecIcon>
+  );
+}
+
 export function Torq() {
   return (
     <WowheadLink id={229177} kind="npc">
